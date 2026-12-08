@@ -1,6 +1,7 @@
 <!--
   The Top Bar (override)
   Post breadcrumbs: Home > Categories > Sub-category > Title
+  Project breadcrumbs: Home > Projects > Title
 -->
 
 <div id="topbar-wrapper" class="row justify-content-center topbar-down">
@@ -30,6 +31,19 @@
           <a href="{{ crumb_cat_url | relative_url }}">{{ crumb_cat }}</a>
         </span>
       {% endif %}
+      <span>{{ page.title }}</span>
+
+    {% elsif page.layout == 'project' or page.collection == 'projects' %}
+      <span>
+        <a href="{{ '/' | relative_url }}">
+          {{ site.data.locales[lang].tabs.home | capitalize }}
+        </a>
+      </span>
+      <span>
+        <a href="{{ '/projects/' | relative_url }}">
+          {{ site.data.locales[lang].tabs.projects | default: 'Projects' }}
+        </a>
+      </span>
       <span>{{ page.title }}</span>
 
     {% else %}
@@ -70,6 +84,8 @@
     <div id="topbar-title">
       {% if page.layout == 'home' %}
         {{- site.data.locales[lang].title | default: site.title -}}
+      {% elsif page.layout == 'project' or page.collection == 'projects' %}
+        {{- page.title -}}
       {% elsif page.collection == 'tabs' %}
         {%- capture tab_key -%}{{ page.url | split: '/' }}{%- endcapture -%}
         {{- site.data.locales[lang].tabs[tab_key] | default: page.title -}}
