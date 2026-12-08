@@ -1,0 +1,53 @@
+---
+layout: page
+# All the Tags of posts.
+---
+
+<div class="tags-toolbar">
+  <label class="tags-toolbar__search" for="tag-search">
+    <span class="sr-only">Search tags</span>
+    <input
+      id="tag-search"
+      type="search"
+      placeholder="Search tags…"
+      autocomplete="off"
+      spellcheck="false"
+    >
+  </label>
+  <div class="tags-toolbar__sort" role="group" aria-label="Sort tags">
+    <button type="button" class="tags-sort is-active" data-sort="alpha">A–Z</button>
+    <button type="button" class="tags-sort" data-sort="count">By count</button>
+  </div>
+</div>
+
+<div id="tags" class="d-flex flex-wrap ml-xl-2 mr-xl-2 tags-cloud" data-tags-src="{{ '/assets/data/tags.json' | relative_url }}">
+  {% assign tags = "" | split: "" %}
+  {% for t in site.tags %}
+    {% assign tags = tags | push: t[0] %}
+  {% endfor %}
+  {% assign sorted_tags = tags | sort_natural %}
+
+  {% for t in sorted_tags %}
+    {% assign count = site.tags[t].size %}
+    <div class="tag-item" data-tag="{{ t | downcase }}" data-count="{{ count }}" data-label="{{ t }}">
+      <a
+        class="tag"
+        id="tag-link-{{ t | slugify }}"
+        href="{{ site.baseurl }}/tags/{{ t | slugify | url_encode }}/"
+        aria-describedby="tag-preview-{{ t | slugify }}"
+      >
+        {{ t }}<span class="text-muted">{{ count }}</span>
+      </a>
+      <div
+        class="tag-preview"
+        id="tag-preview-{{ t | slugify }}"
+        role="tooltip"
+        hidden
+      ></div>
+    </div>
+  {% endfor %}
+</div>
+
+<p id="tags-empty" class="tags-empty" hidden>No tags match that search.</p>
+
+<script src="{{ '/assets/js/tags.js' | relative_url }}" defer></script>

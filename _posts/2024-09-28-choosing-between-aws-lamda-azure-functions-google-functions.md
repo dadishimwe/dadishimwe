@@ -3,10 +3,13 @@ title: Choosing Between AWS Lambda, Azure Functions, and Google Cloud Functions
 date: 2024-09-28 17:00 +0200
 categories: ["Current Career", Software]
 tags: [aws, azure, gcp, aws-lambda, devops]
+image:
+  path: /assets/img/thumbs/serverless.webp
+  alt: "Serverless platforms"
 author: dadishimwe
 ---
 
-<img src="/assets/img/serverless.png" alt="devops" width="600">
+<img src="/assets/img/serverless.webp" alt="devops" width="600">
 
 🚀 **Serverless architecture** is changing how we build applications, and choosing the right platform is crucial. In my latest post, I break down the key differences between AWS Lambda, Azure Functions, and Google Cloud Functions, so you can make an informed choice for your next project. 🌐
 

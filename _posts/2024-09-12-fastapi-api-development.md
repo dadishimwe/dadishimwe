@@ -3,6 +3,9 @@ title: FastAPI - The Future of High-Performance API Development? 🚀
 date: 2024-09-16 17:00 +0200
 categories: ["Current Career", Software]
 tags: [python, fastapi, django]
+image:
+  path: /assets/img/thumbs/fastapi.webp
+  alt: "FastAPI"
 author: dadishimwe
 ---
 

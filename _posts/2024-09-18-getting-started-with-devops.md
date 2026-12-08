@@ -3,10 +3,13 @@ title: Getting Started with DevOps for Your Projects
 date: 2024-09-16 17:00 +0200
 categories: ["Current Career", Software]
 tags: [devops, docker, python]
+image:
+  path: /assets/img/thumbs/devops.webp
+  alt: "DevOps"
 author: dadishimwe
 ---
 
-<img src="/assets/img/devops1.jpg" alt="devops" width="400">
+<img src="/assets/img/devops1.webp" alt="devops" width="400">
 
 # 🚀 Getting Started with DevOps for Python Projects: A Beginner's Guide
 
