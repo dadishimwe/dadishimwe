@@ -5,6 +5,9 @@ date:   2025-07-10 09:00:00 +0600
 categories: ["Current Career", Networking]
 tags: [networking]
 project: networking-projects
+image:
+  path: /assets/img/thumbs/networking-career.webp
+  alt: "Networking career path"
 author: dadishimwe
 ---
 

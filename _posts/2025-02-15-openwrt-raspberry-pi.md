@@ -5,6 +5,9 @@ date:   2025-02-15 10:00:00 +0600
 categories: ["Current Career", Networking]
 tags: [openwrt, raspberry-pi, networking]
 project: networking-projects
+image:
+  path: /assets/img/thumbs/openwrt-raspberry-pi.webp
+  alt: "OpenWRT on Raspberry Pi"
 author: dadishimwe
 ---
 

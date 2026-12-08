@@ -1,0 +1,44 @@
+---
+layout: page
+# The Archives of posts.
+---
+
+{% include lang.html %}
+
+{% assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+
+<div id="archives" class="pl-xl-2">
+{% for year_group in posts_by_year %}
+  {% assign year_count = year_group.items | size %}
+  <span class="lead archives-year">
+    {{ year_group.name }}
+    <span class="archives-year__count">· {{ year_count }} {% if year_count == 1 %}post{% else %}posts{% endif %}</span>
+  </span>
+  <ul class="list-unstyled">
+    {% for post in year_group.items %}
+    <li class="{% if post.image.path %}archives-item--thumb{% endif %}">
+      <div class="archives-row">
+        {% capture this_day %}{{ post.date | date: "%d" }}{% endcapture %}
+        {% capture _mth_df %}{{ site.data.locales[lang].date_format.post.archive_month }}{% endcapture %}
+        {% capture this_month %}{{ post.date | date: _mth_df }}{% endcapture %}
+        <span class="date day">{{ this_day }}</span>
+        <span class="date month small text-muted">{% include no-zero-date.html date_str=this_month %}</span>
+        {% if post.image.path %}
+        <a class="archives-thumb" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
+          <img
+            src="{{ post.image.path | relative_url }}"
+            alt=""
+            width="64"
+            height="64"
+            loading="lazy"
+            decoding="async"
+          >
+        </a>
+        {% endif %}
+        <a class="archives-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+{% endfor %}
+</div>

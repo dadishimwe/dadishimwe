@@ -18,6 +18,38 @@ $tab-count: {{ site.tabs | size | plus: 1 }}; // plus 1 for home tab
   margin-top: 1.5rem;
 }
 
+/* —— Post figures (portrait / landscape) —— */
+.post-content .post-figure {
+  margin: 1.25rem 0 1.5rem;
+  text-align: center;
+}
+
+.post-content .post-figure img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.4rem;
+  border: 1px solid var(--main-border-color);
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.post-content .post-figure--landscape img {
+  width: min(100%, 52rem);
+}
+
+.post-content .post-figure--portrait img {
+  width: auto;
+  max-width: min(100%, 28rem);
+  max-height: 36rem;
+}
+
+.post-content .post-figure figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.88rem;
+  color: var(--text-muted-color);
+  line-height: 1.4;
+}
+
 /* —— Home hero —— */
 .site-hero {
   display: grid;
@@ -551,4 +583,177 @@ $tab-count: {{ site.tabs | size | plus: 1 }}; // plus 1 for home tab
 
 .resume__fun h2 {
   border-bottom: none;
+}
+
+/* —— Tags toolbar / previews —— */
+.tags-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  align-items: center;
+  justify-content: space-between;
+  margin: 1.5rem 0 1rem;
+}
+
+.tags-toolbar__search input {
+  width: min(100%, 18rem);
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--main-border-color);
+  border-radius: 0.35rem;
+  background: transparent;
+  color: var(--text-color);
+}
+
+.tags-toolbar__sort {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.tags-sort {
+  appearance: none;
+  border: 1px solid var(--main-border-color);
+  background: transparent;
+  color: var(--text-color);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.tags-sort.is-active,
+.tags-sort:hover {
+  background: var(--btn-backgroup-hover);
+  color: var(--btn-text-hover);
+  border-color: transparent;
+}
+
+.tag-item {
+  position: relative;
+  margin: 0 0.35rem 0.65rem 0;
+}
+
+.tag-preview {
+  position: absolute;
+  z-index: 20;
+  min-width: 14rem;
+  max-width: 18rem;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid var(--main-border-color);
+  border-radius: 0.4rem;
+  background: var(--main-bg, #fff);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.tag-preview ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tag-preview li + li {
+  margin-top: 0.4rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--main-border-color);
+}
+
+.tag-preview a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  text-decoration: none !important;
+}
+
+.tag-preview__title {
+  font-size: 0.85rem;
+  line-height: 1.3;
+  color: var(--heading-color);
+}
+
+.tag-preview__date,
+.tag-preview__empty {
+  font-size: 0.75rem;
+  color: var(--text-muted-color);
+}
+
+.tags-empty {
+  margin-top: 0.5rem;
+  color: var(--text-muted-color);
+}
+
+/* —— Archives year counts + thumbs —— */
+.archives-year__count {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-muted-color);
+  margin-left: 0.25rem;
+}
+
+#archives .archives-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.55rem;
+}
+
+#archives .archives-thumb {
+  display: inline-flex;
+  width: 64px;
+  height: 64px;
+  border-radius: 0.3rem;
+  overflow: hidden;
+  border: 1px solid var(--main-border-color);
+  flex: 0 0 64px;
+}
+
+#archives .archives-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+#archives .archives-title {
+  flex: 1 1 12rem;
+}
+
+/* —— Sidebar social hover —— */
+.sidebar-bottom a {
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.sidebar-bottom a:hover {
+  transform: translateY(-2px);
+}
+
+.sidebar-bottom a[href*="github"]:hover {
+  color: #181717;
+}
+
+[data-mode="dark"] .sidebar-bottom a[href*="github"]:hover,
+html[data-mode="dark"] .sidebar-bottom a[href*="github"]:hover {
+  color: #f0f0f0;
+}
+
+.sidebar-bottom a[href*="linkedin"]:hover {
+  color: #0a66c2;
+}
+
+.sidebar-bottom a[href*="twitter"]:hover,
+.sidebar-bottom a[href*="x.com"]:hover {
+  color: #1d9bf0;
+}
+
+.sidebar-bottom a[href*="mailto"],
+.sidebar-bottom a[href^="javascript:location.href"] {
+  /* email icon keeps theme color unless hovered */
+}
+
+.sidebar-bottom a[href*="mailto"]:hover,
+.sidebar-bottom a[href^="javascript:location.href"]:hover {
+  color: #c14438;
+}
+
+.sidebar-bottom a[href*="feed.xml"]:hover,
+.sidebar-bottom a[href*="rss"]:hover {
+  color: #f26522;
 }

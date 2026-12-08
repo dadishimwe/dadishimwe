@@ -5,6 +5,9 @@ date:   2025-06-20 14:00:00 +0600
 categories: ["Current Career", Networking]
 tags: [starlink, networking]
 project: networking-projects
+image:
+  path: /assets/img/thumbs/starlink-vs-fiber.webp
+  alt: "Starlink vs Fiber"
 author: dadishimwe
 ---
 

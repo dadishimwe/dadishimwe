@@ -3,6 +3,9 @@ title: How I Optimized REST APIs by 40% Using Advanced Techniques
 date: 2024-09-26 17:00 +0200
 categories: ["Current Career", Software]
 tags: [python, fastapi, api]
+image:
+  path: /assets/img/thumbs/plane.webp
+  alt: "Optimized REST APIs"
 author: dadishimwe
 ---
 

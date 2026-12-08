@@ -5,6 +5,9 @@ date:   2025-04-05 11:30:00 +0600
 categories: ["Current Career", Networking]
 tags: [peplink, speedfusion, networking]
 project: networking-projects
+image:
+  path: /assets/img/thumbs/peplink-bonding.webp
+  alt: "Peplink Bonding"
 author: dadishimwe
 ---
 
