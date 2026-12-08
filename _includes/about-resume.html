@@ -60,16 +60,33 @@
     <h2 id="resume-certs">Certifications</h2>
     <ul class="resume__certs">
       {% for cert in r.certifications %}
-      <li>
+      <li class="resume__cert">
+        {% if cert.logo %}
+          <span class="resume-logo" style="--logo: url('{{ cert.logo | relative_url }}')" aria-hidden="true"></span>
+        {% endif %}
         {% if cert.url and cert.url != '' %}
           <a href="{{ cert.url }}" target="_blank" rel="noopener">{{ cert.name }}</a>
         {% else %}
-          {{ cert.name }}
+          <span>{{ cert.name }}</span>
         {% endif %}
       </li>
       {% endfor %}
     </ul>
   </section>
+
+  {% if r.stack_logos and r.stack_logos.size > 0 %}
+  <section class="resume__section" aria-labelledby="resume-stack">
+    <h2 id="resume-stack">Platforms &amp; tools</h2>
+    <ul class="resume__logo-strip">
+      {% for item in r.stack_logos %}
+      <li class="resume__logo-chip" title="{{ item.name }}">
+        <span class="resume-logo resume-logo--lg" style="--logo: url('{{ item.logo | relative_url }}')" aria-hidden="true"></span>
+        <span class="resume__logo-label">{{ item.name }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
 
   <section class="resume__section" aria-labelledby="resume-education">
     <h2 id="resume-education">Education</h2>
@@ -128,7 +145,12 @@
     <h2 id="resume-oss">Open source</h2>
     {% for item in r.open_source %}
     <div class="resume__oss">
-      <h3>{{ item.name }}</h3>
+      <h3 class="resume__oss-title">
+        {% if item.logo %}
+          <span class="resume-logo" style="--logo: url('{{ item.logo | relative_url }}')" aria-hidden="true"></span>
+        {% endif %}
+        <span>{{ item.name }}</span>
+      </h3>
       <p>{{ item.summary }}</p>
     </div>
     {% endfor %}
