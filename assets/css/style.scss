@@ -1179,3 +1179,107 @@ html.gallery-lightbox-open body {
     transition: none;
   }
 }
+
+/* —— Hello intro (Phase 6, home only) —— */
+html.hello-intro-open,
+html.hello-intro-open body {
+  overflow: hidden;
+}
+
+.hello-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background: rgba(8, 10, 14, 0.92);
+}
+
+.hello-intro[hidden] {
+  display: none !important;
+}
+
+.hello-intro__panel {
+  width: min(100%, 36rem);
+  text-align: center;
+}
+
+.hello-intro__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.hello-intro__code {
+  margin: 0 0 1.5rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #e8f5ef;
+  font-family: "SF Mono", "Fira Code", "Consolas", "Liberation Mono", Menlo, monospace;
+  font-size: clamp(1.35rem, 4.5vw, 2.1rem);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.hello-intro__cursor {
+  display: inline-block;
+  width: 0.55ch;
+  height: 1.05em;
+  margin-left: 0.1ch;
+  vertical-align: text-bottom;
+  background: #7dffa3;
+  animation: hello-intro-blink 1s step-end infinite;
+}
+
+.hello-intro.is-done {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.hello-intro.is-done .hello-intro__cursor {
+  animation: none;
+  opacity: 0;
+}
+
+.hello-intro__skip {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: transparent;
+  color: #f2f2f2;
+  border-radius: 999px;
+  padding: 0.45rem 1.1rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.hello-intro__skip:hover,
+.hello-intro__skip:focus-visible {
+  background: rgba(255, 255, 255, 0.12);
+  outline: none;
+}
+
+@keyframes hello-intro-blink {
+  50% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hello-intro,
+  .hello-intro.is-done {
+    transition: none;
+  }
+
+  .hello-intro__cursor {
+    animation: none;
+  }
+}
