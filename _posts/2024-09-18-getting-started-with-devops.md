@@ -1,8 +1,8 @@
 ---
 title: Getting Started with DevOps for Your Projects
 date: 2024-09-16 17:00 +0200
-categories: [English, Programming, DevOps]
-tags: [programming, backend-development, DevOps, python, docker, automation]
+categories: ["Current Career", Software]
+tags: [devops, docker, python]
 author: dadishimwe
 ---
 

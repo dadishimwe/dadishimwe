@@ -1,8 +1,8 @@
 ---
 title: Image Upload Chaos - From Broken Forms to Seamless File Management
 date: 2025-10-05 10:00 +0200
-categories: [English, Programming, Murugo Journey]
-tags: [murugo, laravel, file-uploads, nginx, debugging]
+categories: ["Personal Projects", Murugo]
+tags: [murugo, laravel, nginx]
 author: dadishimwe
 ---
 

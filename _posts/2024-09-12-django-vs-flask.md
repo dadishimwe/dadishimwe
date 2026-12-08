@@ -1,8 +1,8 @@
 ---
 title: Django vs. Flask, Which Should You Choose?
 date: 2024-09-12 16:00 +0200
-categories: [English, Programming]
-tags: [programming, django, flask, tech-talk]
+categories: ["Current Career", Software]
+tags: [python, django, flask]
 author: dadishimwe
 ---
 

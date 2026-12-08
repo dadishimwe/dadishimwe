@@ -1,8 +1,8 @@
 ---
 title: The Database Dilemma - Why We Started with SQLite and When We Knew We Had to Change
 date: 2025-09-25 10:00 +0200
-categories: [English, Programming, Murugo Journey]
-tags: [murugo, database, sqlite, postgresql, scalability]
+categories: ["Personal Projects", Murugo]
+tags: [murugo, postgresql, sqlite]
 author: dadishimwe
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Navigation Nightmare: How We Solved Desktop Clutter and Mobile Responsiveness"
 date: 2025-10-12 10:00 +0200
-categories: [English, "User Experience", "Murugo Journey"]
-tags: [murugo, ui, ux, responsive-design, tailwindcss]
+categories: ["Personal Projects", Murugo]
+tags: [murugo, ux]
 author: dadishimwe
 ---
 

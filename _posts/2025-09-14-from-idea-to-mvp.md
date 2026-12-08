@@ -1,8 +1,8 @@
 ---
 title: From Idea to MVP - Building Rwanda's First Comprehensive Real Estate Platform
 date: 2025-09-14 10:00 +0200
-categories: [English, Programming, Murugo Journey]
-tags: [murugo, laravel, mvp, real-estate, rwanda]
+categories: ["Personal Projects", Murugo]
+tags: [murugo, laravel]
 author: dadishimwe
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "The Day I Realized My Data Was Doubling: A Cautionary Tale About API Data Management"
 date: 2025-11-10 10:00 +0200
-categories: [English, Programming, "API Journey"]
-tags: [api, database, data-management, python, postgresql, idempotency, best-practices, api-journey]
+categories: ["Personal Projects", Platforms]
+tags: [api, postgresql, python]
 author: dadishimwe
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: Property Management Hell - How We Solved the Array-to-String Conversion Nightmare
 date: 2025-10-02 10:00 +0200
-categories: [English, Programming, Murugo Journey]
-tags: [murugo, laravel, debugging, eloquent, casting]
+categories: ["Personal Projects", Murugo]
+tags: [murugo, laravel]
 author: dadishimwe
 ---
 

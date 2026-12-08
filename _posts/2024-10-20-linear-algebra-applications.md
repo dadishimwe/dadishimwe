@@ -2,8 +2,8 @@
 layout: post
 title:  "Linear Algebra Applications in Machine Learning"
 date:   2024-10-20 11:00:00 +0600
-categories: [Mathematics, Machine Learning]
-tags: [linear algebra, mathematics, machine learning, applications, matrices, vectors, transformations]
+categories: ["Current Career", "Data Science"]
+tags: [machine-learning, data-science]
 author: dadishimwe
 ---
 

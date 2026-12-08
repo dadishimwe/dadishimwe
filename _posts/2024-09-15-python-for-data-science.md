@@ -2,8 +2,8 @@
 layout: post
 title:  "Python for Data Science: A Beginner's Guide"
 date:   2024-09-15 10:00:00 +0600
-categories: [Development, Data Science]
-tags: [python, data science, programming, beginner, pandas, numpy, matplotlib, scikit-learn]
+categories: ["Current Career", "Data Science"]
+tags: [python, data-science]
 author: dadishimwe
 ---
 

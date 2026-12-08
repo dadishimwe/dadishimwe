@@ -2,8 +2,8 @@
 layout: post
 title:  "Networking Basics: Understanding the Fundamentals"
 date:   2024-08-01 09:00:00 +0600
-categories: [Networking]
-tags: [networking, basics, fundamentals, ip-addresses, protocols, topologies]
+categories: ["Current Career", Networking]
+tags: [networking]
 author: dadishimwe
 ---
 

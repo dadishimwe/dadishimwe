@@ -1,0 +1,19 @@
+---
+---
+
+/*
+ If the number of TAB files has changed, the following variable is required.
+ And it must be defined before `@import`.
+*/
+$tab-count: {{ site.tabs | size | plus: 1 }}; // plus 1 for home tab
+
+@import "{{ site.theme }}";
+
+/* append your custom style below */
+
+/* Breathing room under the top bar on list tabs (Categories, Tags, Archives) */
+#page > .card.categories:first-of-type,
+#page > #tags,
+#page > #archives {
+  margin-top: 1.5rem;
+}

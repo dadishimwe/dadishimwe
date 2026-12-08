@@ -1,8 +1,8 @@
 ---
 title: "The Docker Deployment Saga: From Local Development to Production"
 date: 2025-10-22 10:00 +0200
-categories: [English, DevOps, "Murugo Journey"]
-tags: [murugo, docker, deployment, devops, nginx]
+categories: ["Personal Projects", Murugo]
+tags: [murugo, docker, nginx, devops]
 author: dadishimwe
 ---
 

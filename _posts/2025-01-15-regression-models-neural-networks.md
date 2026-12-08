@@ -2,8 +2,8 @@
 layout: post
 title: "Regression Models and Neural Networks: A Comprehensive Guide"
 date: 2025-01-15 14:00:00 +0600
-categories: [English, Data Science, Machine Learning]
-tags: [regression, neural-networks, machine-learning, data-science, linear-regression, logistic-regression, deep-learning, python, scikit-learn, tensorflow]
+categories: [Learning, Datacents]
+tags: [machine-learning, python, data-science]
 author: dadishimwe
 ---
 

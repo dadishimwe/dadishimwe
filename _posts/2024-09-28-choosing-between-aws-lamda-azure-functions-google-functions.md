@@ -1,8 +1,8 @@
 ---
 title: Choosing Between AWS Lambda, Azure Functions, and Google Cloud Functions
 date: 2024-09-28 17:00 +0200
-categories: [English, Programming, DevOps]
-tags: [programming, backend-development, DevOps, aws, azure, gcp, google-cloud, aws-lamda, azure-functions, google-functions]
+categories: ["Current Career", Software]
+tags: [aws, azure, gcp, aws-lambda, devops]
 author: dadishimwe
 ---
 
