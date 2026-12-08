@@ -68,13 +68,56 @@ education:
 
 certifications:
   - name: Fortinet NSE 4 (FortiOS)
+    logo: /assets/img/logos/fortinet.svg
     url:
   - name: Peplink Certified Engineer
+    logo: /assets/img/logos/peplink.svg
     url:
   - name: Universal AI Certificate
+    logo: /assets/img/logos/universal-ai.svg
     url:
   - name: AWS Solutions Architect
+    logo: /assets/img/logos/aws.svg
     url:
+
+# Shown as a logo strip on About (tools / platforms from the resume)
+stack_logos:
+  - name: Fortinet
+    logo: /assets/img/logos/fortinet.svg
+  - name: Peplink
+    logo: /assets/img/logos/peplink.svg
+  - name: Starlink
+    logo: /assets/img/logos/starlink.svg
+  - name: OpenWrt
+    logo: /assets/img/logos/openwrt.svg
+  - name: MikroTik
+    logo: /assets/img/logos/mikrotik.svg
+  - name: Cisco
+    logo: /assets/img/logos/cisco.svg
+  - name: AWS
+    logo: /assets/img/logos/aws.svg
+  - name: Python
+    logo: /assets/img/logos/python.svg
+  - name: PostgreSQL
+    logo: /assets/img/logos/postgresql.svg
+  - name: Docker
+    logo: /assets/img/logos/docker.svg
+  - name: Linux
+    logo: /assets/img/logos/linux.svg
+  - name: TypeScript
+    logo: /assets/img/logos/typescript.svg
+  - name: React
+    logo: /assets/img/logos/react.svg
+  - name: Node.js
+    logo: /assets/img/logos/nodejs.svg
+  - name: FastAPI
+    logo: /assets/img/logos/fastapi.svg
+  - name: Git
+    logo: /assets/img/logos/git.svg
+  - name: Raspberry Pi
+    logo: /assets/img/logos/raspberrypi.svg
+  - name: Meshtastic
+    logo: /assets/img/logos/meshtastic.svg
 
 skills:
   core:
@@ -104,8 +147,10 @@ skills:
 
 open_source:
   - name: OpenWrt (mwan3 / mwan3track)
+    logo: /assets/img/logos/openwrt.svg
     summary: Refined host-probing reliability, timeout logic, and uplink failover thresholds for multi-WAN load-balancing under public maintainer review.
   - name: Meshtastic
+    logo: /assets/img/logos/meshtastic.svg
     summary: Developed and tested off-grid LoRa mesh communication workflows for low-power embedded devices.
 
 selected_project_slugs:
