@@ -29,3 +29,12 @@ Tags are technologies and concepts:
 ## Confidentiality
 
 Before publishing case studies: no client names/logos without permission; no IPs, credentials, serials, internal hostnames, exact topologies, or pricing.
+
+## Images
+
+See `docs/image-guide.md`. Drop raw camera files in `assets/img/new/` (gitignored); convert to WebP before committing.
+
+## Hosting and QA
+
+- Domain / Pages / DNS: `docs/hosting.md`
+- Smoke, Lighthouse, link check: `docs/qa.md`

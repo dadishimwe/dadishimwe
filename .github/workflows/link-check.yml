@@ -1,0 +1,51 @@
+name: Link check
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Mondays 06:00 UTC
+    - cron: "0 6 * * 1"
+  push:
+    branches: [main]
+    paths:
+      - "_posts/**"
+      - "_tabs/**"
+      - "_projects/**"
+      - "_data/**"
+      - "docs/**"
+      - ".github/workflows/link-check.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: link-check
+  cancel-in-progress: true
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: 3.2
+          bundler-cache: true
+
+      - name: Build site
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+
+      - name: Link check (offline / internal)
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --offline
+            --base _site
+            --exclude 'mailto:|javascript:|#'
+            '_site/**/*.html'
+          fail: true
