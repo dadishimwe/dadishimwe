@@ -1,0 +1,27 @@
+{% assign brand = site.data.brand %}
+
+<section class="site-hero" aria-label="Introduction">
+  <div class="site-hero__media">
+    <img
+      src="{{ site.avatar | relative_url }}"
+      alt="{{ brand.name | default: site.social.name }}"
+      width="160"
+      height="160"
+      loading="eager"
+      decoding="async"
+    >
+  </div>
+  <div class="site-hero__copy">
+    <p class="site-hero__name">{{ brand.name | default: site.social.name }}</p>
+    <h1 class="site-hero__tagline">{{ brand.tagline | default: site.tagline }}</h1>
+    <p class="site-hero__bio">{{ brand.bio }}</p>
+    <div class="site-hero__actions">
+      <a class="site-hero__btn site-hero__btn--primary" href="{{ '/archives/' | relative_url }}">
+        {{ brand.cta_blog | default: 'Read the blog' }}
+      </a>
+      <a class="site-hero__btn site-hero__btn--secondary" href="{{ '/projects/' | relative_url }}">
+        {{ brand.cta_projects | default: 'See projects' }}
+      </a>
+    </div>
+  </div>
+</section>

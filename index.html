@@ -1,55 +1,41 @@
 ---
-layout: page
+layout: home
 title: Home
-description: Dadi Ishimwe - Full Stack Developer & Network Engineer. Explore tutorials on networking, web development, data science, and technology solutions including OpenWRT, Peplink, Starlink, Python, and more.
+description: Dadi Ishimwe — network and systems engineer in Kigali. Projects, field notes, and posts on Starlink, Peplink, OpenWrt, SmartView, and software platforms.
 ---
 
-<div class="welcome-section">
-  <h1>Welcome to Dadi Ishimwe's Blog</h1>
-  <p class="subtitle">Full Stack Developer & Digital Architect</p>
-  <p class="description">
-    Exploring networking, development, and mathematics through code and innovation.
-  </p>
-</div>
+{% include hero.html %}
 
-<div class="posts-section">
-  <h2>Recent Posts</h2>
-  
-  {% assign recent_posts = site.posts | sort: "date" | reverse %}
-  {% for post in recent_posts limit: 10 %}
-  <div class="post-item">
-    <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-    <div class="post-meta">{{ post.date | date: "%B %d, %Y" }}</div>
-    <p>{{ post.excerpt | strip_html | truncate: 150 }}</p>
+<section class="home-section home-section--featured" aria-labelledby="featured-heading">
+  <div class="home-section__head">
+    <h2 id="featured-heading">Featured projects</h2>
+    <a href="{{ '/projects/' | relative_url }}">All projects</a>
   </div>
-  {% endfor %}
-</div>
+  <div class="project-grid">
+    {% assign featured = site.projects | where: "featured", true %}
+    {% for project in featured %}
+      {% include project-card.html project=project %}
+    {% endfor %}
+  </div>
+</section>
 
-<div class="projects-section">
-  <h2>Featured Projects</h2>
-  
-  <div class="project-item">
-    <h3><a href="/projects/murugo-real-estate/">Murugo Real Estate</a></h3>
-    <p>A comprehensive technical deep-dive into building Rwanda's first real estate platform. From MVP development with Laravel to production deployment with Docker, covering database migrations, security hardening, and the complete journey from idea to production.</p>
+<section class="home-section home-section--posts" aria-labelledby="recent-heading">
+  <div class="home-section__head">
+    <h2 id="recent-heading">Recent posts</h2>
+    <a href="{{ '/archives/' | relative_url }}">All posts</a>
   </div>
-  
-  <div class="project-item">
-    <h3><a href="/projects/networking-projects/">Networking Projects</a></h3>
-    <p>Collection of networking projects and implementations.</p>
-  </div>
-
-  <div class="project-item">
-    <h3><a href="/projects/datacents-p2p-lending/">Datacents P2P Lending</a></h3>
-    <p>Peer-to-peer lending platform built with modern web technologies.</p>
-  </div>
-
-  <div class="project-item">
-    <h3><a href="/projects/inventory-sync/">Inventory Sync</a></h3>
-    <p>Real-time inventory synchronization system for e-commerce platforms.</p>
-  </div>
-
-  <div class="project-item">
-    <h3><a href="/projects/bash-web-server/">Bash Web Server</a></h3>
-    <p>Lightweight web server implementation using bash scripting.</p>
-  </div>
-</div>
+  <ul class="recent-posts">
+    {% for post in site.posts limit: 5 %}
+    <li class="recent-posts__item">
+      <a class="recent-posts__title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <div class="recent-posts__meta">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %e, %Y" }}</time>
+        {% if post.categories.size > 0 %}
+          <span>· {{ post.categories | join: " / " }}</span>
+        {% endif %}
+      </div>
+      <p class="recent-posts__excerpt">{{ post.excerpt | strip_html | truncate: 140 }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

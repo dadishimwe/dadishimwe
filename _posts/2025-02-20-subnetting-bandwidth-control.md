@@ -4,6 +4,7 @@ title: "Subnetting, Bandwidth Control, and Network Use Cases: A Practical Guide"
 date: 2025-02-20 16:00:00 +0600
 categories: ["Current Career", Networking]
 tags: [networking, subnetting]
+project: networking-projects
 author: dadishimwe
 ---
 

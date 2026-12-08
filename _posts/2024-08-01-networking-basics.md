@@ -4,6 +4,7 @@ title:  "Networking Basics: Understanding the Fundamentals"
 date:   2024-08-01 09:00:00 +0600
 categories: ["Current Career", Networking]
 tags: [networking]
+project: networking-projects
 author: dadishimwe
 ---
 

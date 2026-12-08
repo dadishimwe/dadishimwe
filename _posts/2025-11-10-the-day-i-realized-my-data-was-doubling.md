@@ -3,6 +3,7 @@ title: "The Day I Realized My Data Was Doubling: A Cautionary Tale About API Dat
 date: 2025-11-10 10:00 +0200
 categories: ["Personal Projects", Platforms]
 tags: [api, postgresql, python]
+project: api-shall-and-shall-nots
 author: dadishimwe
 ---
 

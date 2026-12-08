@@ -2,23 +2,66 @@
 layout: page
 ---
 
-<article class="project">
-  <header class="project-header">
-    <h1 class="project-title">{{ page.title }}</h1>
-    {% if page.subtitle %}
-      <h2 class="project-subtitle">{{ page.subtitle }}</h2>
+<article class="project-page">
+  {% if page.cover and page.cover != '' %}
+  <div class="project-page__cover">
+    <img
+      src="{{ page.cover | relative_url }}"
+      alt="{{ page.title }}"
+      width="960"
+      height="540"
+      loading="eager"
+      decoding="async"
+    >
+  </div>
+  {% endif %}
+
+  <header class="project-page__header">
+    <div class="project-page__meta">
+      {% if page.status %}<span class="project-card__status project-card__status--{{ page.status }}">{{ page.status }}</span>{% endif %}
+      {% if page.year %}<span class="project-card__year">{{ page.year }}</span>{% endif %}
+      {% if page.category %}<span class="project-page__category">{{ page.category }}</span>{% endif %}
+    </div>
+    <h1 class="project-page__title">{{ page.title }}</h1>
+    {% if page.role %}<p class="project-page__role">{{ page.role }}</p>{% endif %}
+    {% if page.summary %}<p class="project-page__summary">{{ page.summary }}</p>{% endif %}
+    {% if page.stack %}
+    <ul class="project-card__stack">
+      {% for item in page.stack %}
+        <li>{{ item }}</li>
+      {% endfor %}
+    </ul>
     {% endif %}
+    <div class="project-page__links">
+      {% if page.repo and page.repo != '' %}
+        <a href="{{ page.repo }}" target="_blank" rel="noopener">Repository</a>
+      {% endif %}
+      {% if page.demo and page.demo != '' %}
+        <a href="{{ page.demo }}" target="_blank" rel="noopener">Demo</a>
+      {% endif %}
+    </div>
   </header>
 
-  <div class="project-content">
+  <div class="project-page__content post-content">
     {{ content }}
   </div>
 
-  {% if page.tags %}
-    <div class="project-tags">
-      {% for tag in page.tags %}
-        <a href="{{ 'tags/' | relative_url }}{{ tag | slugify }}" class="project-tag">{{ tag }}</a>
+  {% assign project_slug = page.slug %}
+  {% if project_slug == nil or project_slug == blank %}
+    {% assign project_slug = page.path | split: '/' | last | remove: '.md' %}
+  {% endif %}
+  {% assign related_posts = site.posts | where: "project", project_slug %}
+  {% if related_posts.size > 0 %}
+  <section class="project-page__related">
+    <h2>Related posts</h2>
+    <ul>
+      {% for post in related_posts %}
+      <li>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        <span class="text-muted">{{ post.date | date: "%b %e, %Y" }}</span>
+      </li>
       {% endfor %}
-    </div>
+    </ul>
+  </section>
   {% endif %}
 </article>

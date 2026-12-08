@@ -3,6 +3,7 @@ title: "Building a CLI Tool That Hides Complexity: Making APIs Accessible to Non
 date: 2025-11-13 10:00 +0200
 categories: ["Personal Projects", Platforms]
 tags: [api, cli, python, oauth2]
+project: api-shall-and-shall-nots
 author: dadishimwe
 ---
 

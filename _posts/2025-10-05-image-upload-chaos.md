@@ -3,6 +3,7 @@ title: Image Upload Chaos - From Broken Forms to Seamless File Management
 date: 2025-10-05 10:00 +0200
 categories: ["Personal Projects", Murugo]
 tags: [murugo, laravel, nginx]
+project: murugo-real-estate
 author: dadishimwe
 ---
 

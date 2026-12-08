@@ -4,6 +4,7 @@ title:  "So You Want to Be a Network Nerd? My Guide to Getting Started in Networ
 date:   2025-07-10 09:00:00 +0600
 categories: ["Current Career", Networking]
 tags: [networking]
+project: networking-projects
 author: dadishimwe
 ---
 

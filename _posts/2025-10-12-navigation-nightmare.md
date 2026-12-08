@@ -3,6 +3,7 @@ title: "Navigation Nightmare: How We Solved Desktop Clutter and Mobile Responsiv
 date: 2025-10-12 10:00 +0200
 categories: ["Personal Projects", Murugo]
 tags: [murugo, ux]
+project: murugo-real-estate
 author: dadishimwe
 ---
 
