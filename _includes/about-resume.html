@@ -1,0 +1,159 @@
+{% assign r = site.data.resume %}
+
+<article class="resume">
+  <header class="resume__header">
+    <div class="resume__identity">
+      <h1 class="resume__name">{{ r.name }}</h1>
+      <p class="resume__tagline">{{ r.tagline }}</p>
+      <p class="resume__meta">
+        <span>{{ r.role }}</span>
+        <span aria-hidden="true">·</span>
+        <span>{{ r.location }}</span>
+      </p>
+      <ul class="resume__links">
+        {% for link in r.links %}
+          <li><a href="{{ link.url }}" {% unless link.url contains site.url %}target="_blank" rel="noopener"{% endunless %}>{{ link.label }}</a></li>
+        {% endfor %}
+        <li><a href="mailto:{{ r.email }}">{{ r.email }}</a></li>
+      </ul>
+    </div>
+    {% if r.pdf %}
+    <div class="resume__download">
+      <a class="resume__pdf-btn" href="{{ r.pdf | relative_url }}" download>
+        Download PDF resume
+      </a>
+    </div>
+    {% endif %}
+  </header>
+
+  <section class="resume__section" aria-labelledby="resume-summary">
+    <h2 id="resume-summary">Summary</h2>
+    <p>{{ r.summary }}</p>
+  </section>
+
+  <section class="resume__section" aria-labelledby="resume-experience">
+    <h2 id="resume-experience">Experience</h2>
+    {% for job in r.experience %}
+    <div class="resume__job">
+      <div class="resume__job-head">
+        <h3>{{ job.title }}</h3>
+        <p class="resume__job-org">
+          {{ job.company }}{% if job.location %} · {{ job.location }}{% endif %}
+        </p>
+        <p class="resume__job-dates">
+          {{ job.start }}
+          – {% if job.end == 'present' %}Present{% else %}{{ job.end }}{% endif %}
+        </p>
+      </div>
+      {% if job.bullets %}
+      <ul>
+        {% for bullet in job.bullets %}
+          <li>{{ bullet }}</li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </section>
+
+  <section class="resume__section" aria-labelledby="resume-certs">
+    <h2 id="resume-certs">Certifications</h2>
+    <ul class="resume__certs">
+      {% for cert in r.certifications %}
+      <li>
+        {% if cert.url and cert.url != '' %}
+          <a href="{{ cert.url }}" target="_blank" rel="noopener">{{ cert.name }}</a>
+        {% else %}
+          {{ cert.name }}
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="resume__section" aria-labelledby="resume-education">
+    <h2 id="resume-education">Education</h2>
+    {% for item in r.education %}
+    <div class="resume__edu">
+      <h3>{{ item.credential }}</h3>
+      <p>
+        {{ item.institution }}
+        <span class="resume__job-dates"> · {{ item.start }}–{{ item.end }}</span>
+      </p>
+    </div>
+    {% endfor %}
+  </section>
+
+  <section class="resume__section" aria-labelledby="resume-projects">
+    <h2 id="resume-projects">Selected projects</h2>
+    <div class="resume__projects">
+      {% for slug in r.selected_project_slugs %}
+        {% assign project = site.projects | where: "slug", slug | first %}
+        {% if project %}
+        <a class="resume__project" href="{{ project.url | relative_url }}">
+          <strong>{{ project.title }}</strong>
+          <span>{{ project.summary }}</span>
+        </a>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <p class="resume__more"><a href="{{ '/projects/' | relative_url }}">See all projects</a></p>
+  </section>
+
+  <section class="resume__section" aria-labelledby="resume-skills">
+    <h2 id="resume-skills">Skills</h2>
+    <div class="resume__skills">
+      <div>
+        <h3>Core</h3>
+        <ul>
+          {% for skill in r.skills.core %}<li>{{ skill }}</li>{% endfor %}
+        </ul>
+      </div>
+      <div>
+        <h3>Working</h3>
+        <ul>
+          {% for skill in r.skills.working %}<li>{{ skill }}</li>{% endfor %}
+        </ul>
+      </div>
+      <div>
+        <h3>Exploring</h3>
+        <ul>
+          {% for skill in r.skills.exploring %}<li>{{ skill }}</li>{% endfor %}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="resume__section" aria-labelledby="resume-oss">
+    <h2 id="resume-oss">Open source</h2>
+    {% for item in r.open_source %}
+    <div class="resume__oss">
+      <h3>{{ item.name }}</h3>
+      <p>{{ item.summary }}</p>
+    </div>
+    {% endfor %}
+  </section>
+
+  <section class="resume__section" aria-labelledby="resume-languages">
+    <h2 id="resume-languages">Languages</h2>
+    <ul class="resume__langs">
+      {% for lang in r.languages %}
+        <li><strong>{{ lang.name }}</strong> — {{ lang.level }}</li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  {% if r.fun_footer %}
+  <section class="resume__section resume__fun" aria-labelledby="resume-fun">
+    <h2 id="resume-fun">Quick profile</h2>
+    <pre class="resume__code" tabindex="0"><code>const dadi = {
+  name: "{{ r.fun_footer.name }}",
+  location: "{{ r.fun_footer.location }}",
+  role: "{{ r.fun_footer.role }}",
+  focus: [
+{% for item in r.fun_footer.focus %}    "{{ item }}"{% unless forloop.last %},{% endunless %}
+{% endfor %}  ]
+};</code></pre>
+  </section>
+  {% endif %}
+</article>

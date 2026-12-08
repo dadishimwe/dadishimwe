@@ -1,0 +1,133 @@
+# Single source of truth for About + PDF resume.
+# Do not add unpublished / confidential client or product names.
+
+name: Dadi Ishimwe
+tagline: Network & systems engineer building connectivity, software and robots from Kigali
+role: Security Network Engineer & Software Engineer
+location: Kigali, Rwanda
+email: dadishimwe0@gmail.com
+phone: "+250 795 392 412"
+website: https://www.dadishimwe.com
+pdf: /assets/resume/dadi-ishimwe.pdf
+
+links:
+  - label: GitHub
+    url: https://github.com/dadishimwe
+  - label: LinkedIn
+    url: https://linkedin.com/in/dadishimwe
+  - label: Website
+    url: https://www.dadishimwe.com
+  - label: Blog
+    url: https://blog.dadishimwe.com
+
+summary: >-
+  Security network engineer and software engineer specializing in resilient
+  multi-WAN infrastructure, cloud architecture, and full-stack telemetry systems.
+  Experienced building enterprise network monitoring platforms, contributing to
+  open-source routing and mesh protocols, and applying machine learning to
+  real-world infrastructure and economic problems.
+
+experience:
+  - company: Zuba Broadband
+    title: Security Network Engineer & Software Engineer
+    location: Rwanda
+    start: 2025-04
+    end: present
+    bullets:
+      - Architect and deploy enterprise network infrastructure, including multi-WAN failover, firewall policy, and incident response.
+      - Built SmartView, an internal telemetry and reporting platform integrating Starlink and Peplink APIs for real-time diagnostics and billing-cycle usage reporting.
+      - Expanded internal software with customer tracking and a centralized Helpdesk to streamline technical operations.
+
+  - company: Zuba Broadband
+    title: Technical Intern
+    location: Rwanda
+    start: 2024-08
+    end: 2025-04
+    bullets:
+      - Designed and launched the company’s front-facing web platform and a customer CRM to streamline onboarding and management.
+      - Conducted on-site enterprise network installations, hardware configuration, and connectivity troubleshooting.
+
+  - company: Rafiki International School
+    title: IT Apprentice
+    location: Rwanda
+    start: 2024-07
+    end: 2024-07
+    bullets:
+      - Deployed and managed a biometric attendance system that improved staff time-tracking accuracy and reporting.
+      - Maintained campus network infrastructure, configured classroom technology, and led staff training that increased adoption and reduced support tickets.
+
+education:
+  - institution: MIT Emerging Talent
+    credential: Certificate in Computer and Data Science
+    start: 2024
+    end: 2025
+  - institution: Rafiki International School
+    credential: High School Diploma (Valedictorian)
+    start: 2009
+    end: 2024
+
+certifications:
+  - name: Fortinet NSE 4 (FortiOS)
+    url:
+  - name: Peplink Certified Engineer
+    url:
+  - name: Universal AI Certificate
+    url:
+  - name: AWS Solutions Architect
+    url:
+
+skills:
+  core:
+    - Multi-WAN failover & bonding
+    - Peplink / SpeedFusion
+    - Starlink Enterprise
+    - FortiGate policy & security
+    - Python
+    - PostgreSQL
+    - Docker
+    - Linux
+    - REST APIs
+  working:
+    - JavaScript / TypeScript
+    - React
+    - Node.js / Fastify
+    - OpenWrt
+    - MikroTik
+    - BGP / OSPF / VLANs / VPNs
+    - Cisco Catalyst
+    - Git
+    - AWS
+  exploring:
+    - XGBoost / pandas / SHAP
+    - Meshtastic / LoRa
+    - Machine learning for infrastructure & risk
+
+open_source:
+  - name: OpenWrt (mwan3 / mwan3track)
+    summary: Refined host-probing reliability, timeout logic, and uplink failover thresholds for multi-WAN load-balancing under public maintainer review.
+  - name: Meshtastic
+    summary: Developed and tested off-grid LoRa mesh communication workflows for low-power embedded devices.
+
+selected_project_slugs:
+  - murugo-real-estate
+  - smartview
+  - networking-projects
+  - datacents-p2p-lending
+
+languages:
+  - name: English
+    level: Fluent
+  - name: Kinyarwanda
+    level: Native
+  - name: French
+    level: Conversational
+
+fun_footer:
+  name: Dadi Ishimwe
+  location: Kigali
+  role: Security Network Engineer & Software Engineer
+  focus:
+    - multi-WAN infrastructure
+    - SmartView telemetry
+    - OpenWrt & Meshtastic
+    - documenting the work in the open
