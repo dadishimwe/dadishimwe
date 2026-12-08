@@ -50,18 +50,18 @@ layout: page
   {% if project_slug == nil or project_slug == blank %}
     {% assign project_slug = page.path | split: '/' | last | remove: '.md' %}
   {% endif %}
-  {% assign related_posts = site.posts | where: "project", project_slug %}
+  {% assign related_posts = site.posts | where: "project", project_slug | sort: "date" %}
   {% if related_posts.size > 0 %}
   <section class="project-page__related">
     <h2>Related posts</h2>
-    <ul>
+    <ol class="project-page__related-list">
       {% for post in related_posts %}
       <li>
         <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
         <span class="text-muted">{{ post.date | date: "%b %e, %Y" }}</span>
       </li>
       {% endfor %}
-    </ul>
+    </ol>
   </section>
   {% endif %}
 </article>

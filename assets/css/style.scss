@@ -388,9 +388,8 @@ $tab-count: {{ site.tabs | size | plus: 1 }}; // plus 1 for home tab
   border-top: 1px solid var(--main-border-color);
 }
 
-.project-page__related ul {
-  list-style: none;
-  padding: 0;
+.project-page__related ul,
+.project-page__related ol {
   margin: 0.75rem 0 0;
 }
 
@@ -680,40 +679,251 @@ $tab-count: {{ site.tabs | size | plus: 1 }}; // plus 1 for home tab
   color: var(--text-muted-color);
 }
 
-/* —— Archives year counts + thumbs —— */
-.archives-year__count {
-  font-size: 0.85rem;
+/* —— Archives (clean timeline; disables Chirpy absolute dots) —— */
+#archives.archives-clean {
+  letter-spacing: normal;
+}
+
+#archives.archives-clean span.lead,
+#archives.archives-clean .lead {
+  /* neutralize theme year styles if any leak through */
+  position: static;
+  left: auto;
+}
+
+#archives.archives-clean .archives-year {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.65rem;
+  margin: 1.75rem 0 0.85rem;
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.3;
+  position: static;
+  left: auto;
+}
+
+#archives.archives-clean .archives-year:first-child {
+  margin-top: 0.25rem;
+}
+
+#archives.archives-clean .archives-year::after {
+  display: none !important;
+  content: none !important;
+}
+
+#archives.archives-clean .archives-year__count {
+  font-size: 0.9rem;
   font-weight: 500;
   color: var(--text-muted-color);
-  margin-left: 0.25rem;
 }
 
-#archives .archives-row {
-  display: flex;
+#archives.archives-clean .archives-list {
+  margin: 0;
+  padding: 0;
+  border-left: 2px solid var(--main-border-color);
+  margin-left: 4.25rem;
+}
+
+#archives.archives-clean .archives-item {
+  display: grid;
+  grid-template-columns: 4.25rem 0.75rem minmax(0, 1fr);
+  column-gap: 0.65rem;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 0.35rem 0.55rem;
+  position: relative;
+  margin-left: -4.25rem;
+  padding: 0.55rem 0 0.55rem 0;
+  line-height: 1.35;
+  font-size: 1rem;
+  background: transparent !important;
+  background-image: none !important;
 }
 
-#archives .archives-thumb {
-  display: inline-flex;
-  width: 64px;
-  height: 64px;
+#archives.archives-clean .archives-item::before,
+#archives.archives-clean .archives-item::after {
+  display: none !important;
+  content: none !important;
+}
+
+#archives.archives-clean .archives-item--has-thumb {
+  grid-template-columns: 4.25rem 0.75rem 3rem minmax(0, 1fr);
+}
+
+#archives.archives-clean .archives-date {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  line-height: 1.15;
+  white-space: nowrap;
+  width: auto;
+  margin: 0;
+  position: static;
+  left: auto;
+}
+
+#archives.archives-clean .archives-date__day {
+  font-size: 0.95rem;
+  font-weight: 600;
+  width: auto;
+  margin: 0;
+  position: static;
+  left: auto;
+}
+
+#archives.archives-clean .archives-date__month {
+  font-size: 0.75rem;
+  color: var(--text-muted-color);
+  text-transform: uppercase;
+  width: auto;
+  text-align: right;
+}
+
+#archives.archives-clean .archives-date__month::before,
+#archives.archives-clean .archives-date__month ~ a::before,
+#archives.archives-clean a::before {
+  display: none !important;
+  content: none !important;
+}
+
+#archives.archives-clean .archives-dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  background: var(--timeline-node-bg, #6c757d);
+  border: 2px solid var(--main-bg, #fff);
+  box-shadow: 0 0 0 1px var(--main-border-color);
+  justify-self: center;
+  flex-shrink: 0;
+}
+
+#archives.archives-clean .archives-thumb {
+  display: block;
+  width: 3rem;
+  height: 3rem;
   border-radius: 0.3rem;
   overflow: hidden;
   border: 1px solid var(--main-border-color);
-  flex: 0 0 64px;
+  flex: none;
 }
 
-#archives .archives-thumb img {
+#archives.archives-clean .archives-thumb img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
 }
 
-#archives .archives-title {
-  flex: 1 1 12rem;
+#archives.archives-clean .archives-title {
+  margin: 0 !important;
+  position: static !important;
+  top: auto !important;
+  display: block;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: unset;
+  line-height: 1.35;
+}
+
+@media (max-width: 575.98px) {
+  #archives.archives-clean .archives-list {
+    margin-left: 3.5rem;
+  }
+
+  #archives.archives-clean .archives-item {
+    grid-template-columns: 3.5rem 0.65rem minmax(0, 1fr);
+    margin-left: -3.5rem;
+  }
+
+  #archives.archives-clean .archives-item--has-thumb {
+    grid-template-columns: 3.5rem 0.65rem 2.5rem minmax(0, 1fr);
+  }
+
+  #archives.archives-clean .archives-thumb {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+}
+
+/* —— Category subcategory post lists —— */
+.category-sub {
+  display: block;
+}
+
+.category-sub__head {
+  width: 100%;
+}
+
+.category-sub__toggle.collapsed i {
+  transform: rotate(0deg);
+}
+
+.category-sub__toggle:not(.collapsed) i {
+  transform: rotate(90deg);
+}
+
+.category-sub__toggle i {
+  transition: transform 0.15s ease;
+}
+
+.category-sub__posts {
+  margin-top: 0.65rem;
+  padding-left: 1.6rem;
+}
+
+.category-post-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.category-post-list li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  align-items: baseline;
+  padding: 0.35rem 0;
+  border-top: 1px solid var(--main-border-color);
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+
+.category-post-list time {
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+/* —— Project shot grid —— */
+.project-shots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.85rem;
+  margin: 1.25rem 0 1.75rem;
+}
+
+.project-shots .post-figure {
+  margin: 0;
+}
+
+.project-shots .post-figure img {
+  width: 100%;
+  max-height: 14rem;
+  object-fit: cover;
+}
+
+.project-page__related-list {
+  list-style: decimal;
+  padding-left: 1.25rem;
+  margin: 0.75rem 0 0;
+}
+
+.project-page__related-list li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--main-border-color);
 }
 
 /* —— Sidebar social hover —— */
