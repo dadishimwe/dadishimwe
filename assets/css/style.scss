@@ -967,3 +967,215 @@ html[data-mode="dark"] .sidebar-bottom a[href*="github"]:hover {
 .sidebar-bottom a[href*="rss"]:hover {
   color: #f26522;
 }
+
+/* —— Gallery (Phase 5) —— */
+.gallery-intro {
+  margin: 1.5rem 0 1.25rem;
+  color: var(--text-muted-color);
+  max-width: 40rem;
+}
+
+.gallery__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.gallery__chip {
+  appearance: none;
+  border: 1px solid var(--main-border-color);
+  background: transparent;
+  color: var(--text-color);
+  border-radius: 999px;
+  padding: 0.3rem 0.85rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.gallery__chip.is-active,
+.gallery__chip:hover {
+  background: var(--btn-backgroup-hover);
+  color: var(--btn-text-hover);
+  border-color: transparent;
+}
+
+.gallery__chip:focus-visible {
+  outline: 2px solid var(--text-color);
+  outline-offset: 2px;
+}
+
+.gallery__status {
+  margin: 0 0 0.85rem;
+  font-size: 0.85rem;
+  color: var(--text-muted-color);
+  min-height: 1.25em;
+}
+
+.gallery__grid {
+  width: 100%;
+  min-height: 12rem;
+  /* Fallback before JS justified layout (avoids full-width stack flash) */
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: 0.5rem;
+  align-items: stretch;
+}
+
+.gallery__grid.is-justified {
+  display: block;
+  position: relative;
+}
+
+.gallery__item {
+  appearance: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: var(--main-border-color);
+  overflow: hidden;
+  cursor: zoom-in;
+  display: block;
+  width: 100%;
+  min-height: 0;
+}
+
+.gallery__item:focus-visible {
+  outline: 2px solid var(--text-color);
+  outline-offset: 2px;
+  z-index: 1;
+}
+
+.gallery__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  vertical-align: top;
+}
+
+html.gallery-lightbox-open,
+html.gallery-lightbox-open body {
+  overflow: hidden;
+}
+
+.gallery-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.gallery-lightbox[hidden] {
+  display: none !important;
+}
+
+.gallery-lightbox__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 12, 16, 0.82);
+  border: 0;
+  padding: 0;
+  cursor: zoom-out;
+}
+
+.gallery-lightbox__panel {
+  position: relative;
+  z-index: 1;
+  width: min(96vw, 64rem);
+  max-height: 92vh;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.gallery-lightbox__figure {
+  margin: 0;
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+
+.gallery-lightbox__img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(92vh - 3rem);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  background: #111;
+  border-radius: 0.25rem;
+}
+
+.gallery-lightbox__caption {
+  margin-top: 0.65rem;
+  color: #e8e8e8;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  text-align: center;
+  max-width: 42rem;
+}
+
+.gallery-lightbox__close,
+.gallery-lightbox__nav {
+  appearance: none;
+  border: 0;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.gallery-lightbox__close:hover,
+.gallery-lightbox__nav:hover,
+.gallery-lightbox__close:focus-visible,
+.gallery-lightbox__nav:focus-visible {
+  background: rgba(255, 255, 255, 0.22);
+  outline: none;
+}
+
+.gallery-lightbox__close {
+  position: absolute;
+  top: -0.25rem;
+  right: 0.15rem;
+  z-index: 2;
+}
+
+@media (max-width: 767px) {
+  .gallery-lightbox__panel {
+    grid-template-columns: 1fr;
+    width: min(96vw, 40rem);
+  }
+
+  .gallery-lightbox__nav {
+    position: absolute;
+    bottom: -0.25rem;
+    z-index: 2;
+  }
+
+  .gallery-lightbox__nav--prev { left: 0.25rem; }
+  .gallery-lightbox__nav--next { right: 0.25rem; }
+
+  .gallery-lightbox__figure {
+    padding-bottom: 2.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery__chip,
+  .gallery-lightbox__close,
+  .gallery-lightbox__nav {
+    transition: none;
+  }
+}

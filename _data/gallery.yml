@@ -1,0 +1,316 @@
+# Curated gallery — WebP only; dimensions for CLS-safe layout
+images:
+  - id: nature-20250610-153730
+    src: /assets/img/gallery/nature-20250610-153730.webp
+    thumb: /assets/img/gallery/thumbs/nature-20250610-153730.webp
+    width: 1600
+    height: 900
+    tag: nature
+    alt: "Golden-hour garden path"
+    caption: "Sun through the canopy over a stone walkway."
+
+  - id: nature-20251016-112836
+    src: /assets/img/gallery/nature-20251016-112836.webp
+    thumb: /assets/img/gallery/thumbs/nature-20251016-112836.webp
+    width: 900
+    height: 1600
+    tag: nature
+    alt: "Stone stairs through green"
+    caption: "Looking up a hillside stairway into open sky."
+
+  - id: nature-20260110-083418
+    src: /assets/img/gallery/nature-20260110-083418.webp
+    thumb: /assets/img/gallery/thumbs/nature-20260110-083418.webp
+    width: 1600
+    height: 900
+    tag: nature
+    alt: "Lake curve and hills"
+    caption: "Elevated view of a winding lake through green hills."
+
+  - id: nature-20251107-150825
+    src: /assets/img/gallery/nature-20251107-150825.webp
+    thumb: /assets/img/gallery/thumbs/nature-20251107-150825.webp
+    width: 1600
+    height: 900
+    tag: nature
+    alt: "Cave mouth to forest"
+    caption: "Dark volcanic rock opening onto bright jungle."
+
+  - id: nature-20260107-065752
+    src: /assets/img/gallery/nature-20260107-065752.webp
+    thumb: /assets/img/gallery/thumbs/nature-20260107-065752.webp
+    width: 900
+    height: 1600
+    tag: nature
+    alt: "Purple heart blooms"
+    caption: "Tradescantia leaves with small lilac flowers."
+
+  - id: nature-20250918-134213
+    src: /assets/img/gallery/nature-20250918-134213.webp
+    thumb: /assets/img/gallery/thumbs/nature-20250918-134213.webp
+    width: 1600
+    height: 900
+    tag: nature
+    alt: "Stone fire pit overlook"
+    caption: "Patio and fire pit above a lake and islands."
+
+  - id: nature-20260121-083334
+    src: /assets/img/gallery/nature-20260121-083334.webp
+    thumb: /assets/img/gallery/thumbs/nature-20260121-083334.webp
+    width: 1600
+    height: 900
+    tag: nature
+    alt: "Mountain road valley"
+    caption: "Yellow center line into a forested V-shaped valley."
+
+  - id: nature-20260122-100245
+    src: /assets/img/gallery/nature-20260122-100245.webp
+    thumb: /assets/img/gallery/thumbs/nature-20260122-100245.webp
+    width: 900
+    height: 1600
+    tag: nature
+    alt: "Yellow Senna cluster"
+    caption: "Close-up of yellow blooms and green buds."
+
+  - id: nature-20250612-112834
+    src: /assets/img/gallery/nature-20250612-112834.webp
+    thumb: /assets/img/gallery/thumbs/nature-20250612-112834.webp
+    width: 1600
+    height: 900
+    tag: nature
+    alt: "Mountain window seat"
+    caption: "Valley and hills framed by a lodge window."
+
+  - id: nature-20260110-083516
+    src: /assets/img/gallery/nature-20260110-083516.webp
+    thumb: /assets/img/gallery/thumbs/nature-20260110-083516.webp
+    width: 900
+    height: 1600
+    tag: nature
+    alt: "Lakeside hillside homes"
+    caption: "Red roofs tucked into forest above the water."
+
+  - id: nature-20250611-085825
+    src: /assets/img/gallery/nature-20250611-085825.webp
+    thumb: /assets/img/gallery/thumbs/nature-20250611-085825.webp
+    width: 1600
+    height: 900
+    tag: nature
+    alt: "Cat in the grass"
+    caption: "White-and-ginger cat stalking through a sunlit field."
+
+  - id: nature-20260123-131615
+    src: /assets/img/gallery/nature-20260123-131615.webp
+    thumb: /assets/img/gallery/thumbs/nature-20260123-131615.webp
+    width: 1600
+    height: 326
+    tag: nature
+    alt: "Panorama of hills and lake"
+    caption: "Wide ridge view toward islands and a distant cone peak."
+
+  - id: nature-20250519-135210
+    src: /assets/img/gallery/nature-20250519-135210.webp
+    thumb: /assets/img/gallery/thumbs/nature-20250519-135210.webp
+    width: 1200
+    height: 1600
+    tag: nature
+    alt: "Courtyard vine trellis"
+    caption: "Black metal trellis thick with vines in a quiet courtyard."
+
+  - id: nature-20251106-152142
+    src: /assets/img/gallery/nature-20251106-152142.webp
+    thumb: /assets/img/gallery/thumbs/nature-20251106-152142.webp
+    width: 900
+    height: 1600
+    tag: nature
+    alt: "Garden stakes over the lake"
+    caption: "Climbing crops in the foreground, lake and hills beyond."
+
+  - id: nature-20250617-093406
+    src: /assets/img/gallery/nature-20250617-093406.webp
+    thumb: /assets/img/gallery/thumbs/nature-20250617-093406.webp
+    width: 1600
+    height: 900
+    tag: nature
+    alt: "Garden path between lodges"
+    caption: "Tropical plantings along a stone walkway."
+
+  - id: nature-20260107-065356
+    src: /assets/img/gallery/nature-20260107-065356.webp
+    thumb: /assets/img/gallery/thumbs/nature-20260107-065356.webp
+    width: 900
+    height: 1600
+    tag: nature
+    alt: "Purple garden bells"
+    caption: "Two purple bell flowers above dry soil."
+
+  - id: nature-20250909-111420
+    src: /assets/img/gallery/nature-20250909-111420.webp
+    thumb: /assets/img/gallery/thumbs/nature-20250909-111420.webp
+    width: 1600
+    height: 900
+    tag: nature
+    alt: "Cattle under the tree"
+    caption: "Cows grazing a dry pasture under a wide canopy."
+
+  - id: nature-20260408-155129
+    src: /assets/img/gallery/nature-20260408-155129.webp
+    thumb: /assets/img/gallery/thumbs/nature-20260408-155129.webp
+    width: 1600
+    height: 900
+    tag: nature
+    alt: "Storm-break sunset"
+    caption: "Dark clouds split by orange light over a quiet road."
+
+  - id: nature-20250520-133519
+    src: /assets/img/gallery/nature-20250520-133519.webp
+    thumb: /assets/img/gallery/thumbs/nature-20250520-133519.webp
+    width: 1200
+    height: 1600
+    tag: nature
+    alt: "Trees beyond the canopy"
+    caption: "Balcony geometry opening onto sunlit trees."
+
+  - id: nature-20260112-033722
+    src: /assets/img/gallery/nature-20260112-033722.webp
+    thumb: /assets/img/gallery/thumbs/nature-20260112-033722.webp
+    width: 1600
+    height: 900
+    tag: nature
+    alt: "Dawn mist in the valley"
+    caption: "Terrace overlook with warm lights in low fog."
+
+  - id: nature-20250617-091214
+    src: /assets/img/gallery/nature-20250617-091214.webp
+    thumb: /assets/img/gallery/thumbs/nature-20250617-091214.webp
+    width: 1600
+    height: 900
+    tag: nature
+    alt: "Lodge eaves and ferns"
+    caption: "Stone and timber lodge with balcony plants under blue sky."
+
+  - id: nature-20260116-122005
+    src: /assets/img/gallery/nature-20260116-122005.webp
+    thumb: /assets/img/gallery/thumbs/nature-20260116-122005.webp
+    width: 1600
+    height: 900
+    tag: nature
+    alt: "Wake and buoy line"
+    caption: "Boat wake toward a hazy shoreline."
+
+  - id: nature-20250511-122701
+    src: /assets/img/gallery/nature-20250511-122701.webp
+    thumb: /assets/img/gallery/thumbs/nature-20250511-122701.webp
+    width: 1600
+    height: 1200
+    tag: nature
+    alt: "Potted corner garden"
+    caption: "Ferns and flowering pots against brick and wood."
+
+  - id: nature-20250522-093726
+    src: /assets/img/gallery/nature-20250522-093726.webp
+    thumb: /assets/img/gallery/thumbs/nature-20250522-093726.webp
+    width: 1600
+    height: 1200
+    tag: nature
+    alt: "Window to the water"
+    caption: "Bamboo vanity framed by a lake view."
+
+  - id: nature-20260227-154729
+    src: /assets/img/gallery/nature-20260227-154729.webp
+    thumb: /assets/img/gallery/thumbs/nature-20260227-154729.webp
+    width: 1600
+    height: 900
+    tag: nature
+    alt: "Sunset through ivy windows"
+    caption: "Cafe interior silhouetted against a golden horizon."
+
+  - id: nature-20260109-071955
+    src: /assets/img/gallery/nature-20260109-071955.webp
+    thumb: /assets/img/gallery/thumbs/nature-20260109-071955.webp
+    width: 1600
+    height: 900
+    tag: nature
+    alt: "Open water from the bow"
+    caption: "Life jackets and a calm horizon on a small boat."
+
+  - id: nature-20260326-151512
+    src: /assets/img/gallery/nature-20260326-151512.webp
+    thumb: /assets/img/gallery/thumbs/nature-20260326-151512.webp
+    width: 1600
+    height: 900
+    tag: nature
+    alt: "Road under afternoon clouds"
+    caption: "Two-lane road bordered by green, bright cumulus ahead."
+
+  - id: tech-drone-flight
+    src: /assets/img/gallery/tech-drone-flight.webp
+    thumb: /assets/img/gallery/thumbs/tech-drone-flight.webp
+    width: 1600
+    height: 890
+    tag: tech
+    alt: "Drone 1 in flight"
+    caption: "Later flight after the five-day test campaign."
+
+  - id: tech-drone-airframe
+    src: /assets/img/gallery/tech-drone-airframe.webp
+    thumb: /assets/img/gallery/thumbs/tech-drone-airframe.webp
+    width: 1600
+    height: 1200
+    tag: tech
+    alt: "Drone 1 airframe"
+    caption: "Fixed-wing foam airframe from the Drone 1 build."
+
+  - id: tech-openwrt
+    src: /assets/img/gallery/tech-openwrt.webp
+    thumb: /assets/img/gallery/thumbs/tech-openwrt.webp
+    width: 750
+    height: 500
+    tag: tech
+    alt: "OpenWrt on Raspberry Pi"
+    caption: "Custom router build running OpenWrt."
+
+  - id: tech-drone-motor
+    src: /assets/img/gallery/tech-drone-motor.webp
+    thumb: /assets/img/gallery/thumbs/tech-drone-motor.webp
+    width: 1600
+    height: 1199
+    tag: tech
+    alt: "Drone 1 rear motor"
+    caption: "Pusher motor and aluminum propeller after the Day Two redesign."
+
+  - id: tech-peplink
+    src: /assets/img/gallery/tech-peplink.webp
+    thumb: /assets/img/gallery/thumbs/tech-peplink.webp
+    width: 992
+    height: 913
+    tag: tech
+    alt: "Peplink bonding gear"
+    caption: "Multi-WAN / SpeedFusion hardware in the field."
+
+  - id: tech-drone-bench
+    src: /assets/img/gallery/tech-drone-bench.webp
+    thumb: /assets/img/gallery/thumbs/tech-drone-bench.webp
+    width: 1600
+    height: 1200
+    tag: tech
+    alt: "Drone 1 on the bench"
+    caption: "Foam, wood braces, and control wiring during assembly."
+
+  - id: tech-smartview
+    src: /assets/img/gallery/tech-smartview.webp
+    thumb: /assets/img/gallery/thumbs/tech-smartview.webp
+    width: 992
+    height: 913
+    tag: tech
+    alt: "SmartView telemetry"
+    caption: "Network telemetry and usage reporting platform."
+
+  - id: tech-starlink
+    src: /assets/img/gallery/tech-starlink.webp
+    thumb: /assets/img/gallery/thumbs/tech-starlink.webp
+    width: 1600
+    height: 900
+    tag: tech
+    alt: "Starlink and fibre context"
+    caption: "Connectivity work across satellite and terrestrial links."

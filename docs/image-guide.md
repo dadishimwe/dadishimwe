@@ -8,7 +8,7 @@
 | Raw camera dumps | `assets/img/new/` (temporary) | Convert out of here; do not link posts at these originals |
 | Archive thumbnails | `assets/img/thumbs/` | ~128–160px wide, referenced via `image.path` in front matter |
 | Project covers | `assets/img/projects/` | ~1200px wide max |
-| Gallery (Phase 5) | `assets/img/gallery/` (+ optional `thumbs/`) | Self-host; don’t hotlink Google Photos |
+| Gallery | `assets/img/gallery/` + `thumbs/` | Full ~1600px + ~480px thumbs; register in `_data/gallery.yml` |
 | Profile / brand | `assets/img/profile.jpeg` (or `.webp`) | Under ~150 KB |
 
 ## Extension / format
@@ -28,6 +28,8 @@ Prefer **WebP** for photos, screenshots, and covers:
 | In-post image | 1200–1600px | under ~200–300 KB |
 | Project cover | ~1200px | under ~200 KB |
 | Archive / card thumb | 128–320px | under ~15 KB |
+| Gallery full | 1200–1600px | under ~450 KB |
+| Gallery thumb | ~480px | under ~40 KB |
 | Profile | ~800px | under ~150 KB |
 
 Always set `width` / `height` (or CSS aspect-ratio) and `loading="lazy"` except LCP/hero images.
@@ -52,4 +54,10 @@ cwebp -q 75 /tmp/t.png -o assets/img/thumbs/name.webp
 # in-post
 sips -Z 1200 input.jpg --out /tmp/lg.jpg
 cwebp -q 78 /tmp/lg.jpg -o assets/img/posts/name.webp
+
+# gallery (ImageMagick handles Pixel Motion Photos better than sips alone)
+magick assets/img/new/PXL_….jpg -auto-orient -resize '1600x1600>' /tmp/g.jpg
+cwebp -q 74 /tmp/g.jpg -o assets/img/gallery/name.webp
 ```
+
+Drop raw dumps in `assets/img/new/` (gitignored). Curate into `_data/gallery.yml` with `width` / `height` / `tag` / captions — never commit the dump folder.
