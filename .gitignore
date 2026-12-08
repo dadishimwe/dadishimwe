@@ -25,3 +25,7 @@ assets/js/dist
 
 # Local planning (not for remote)
 BLOG_IMPROVEMENT_PLAN.md
+
+# Raw photo drop zone — convert before committing
+assets/img/new/
+.tmp/
