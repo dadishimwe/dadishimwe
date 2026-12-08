@@ -2,8 +2,8 @@
 layout: post
 title:  "So You Want to Be a Network Nerd? My Guide to Getting Started in Networking"
 date:   2025-07-10 09:00:00 +0600
-categories: [Networking, Career]
-tags: [networking, career advice, certifications, learning, IT careers]
+categories: ["Current Career", Networking]
+tags: [networking]
 author: dadishimwe
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Session Security for Financial Apps: Why Standard Security Wasn’t Enough"
 date: 2025-10-13 10:00 +0200
-categories: [English, Security, "Murugo Journey"]
-tags: [murugo, security, sessions, laravel, best-practices]
+categories: ["Personal Projects", Murugo]
+tags: [murugo, laravel, security]
 author: dadishimwe
 ---
 

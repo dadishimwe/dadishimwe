@@ -1,8 +1,8 @@
 ---
 title: "Building a CLI Tool That Hides Complexity: Making APIs Accessible to Non-Technical Teams"
 date: 2025-11-13 10:00 +0200
-categories: [English, Programming, "API Journey"]
-tags: [api, cli, python, oauth2, automation, developer-tools, api-journey, user-experience]
+categories: ["Personal Projects", Platforms]
+tags: [api, cli, python, oauth2]
 author: dadishimwe
 ---
 

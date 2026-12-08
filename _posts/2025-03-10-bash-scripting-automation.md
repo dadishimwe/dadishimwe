@@ -2,8 +2,8 @@
 layout: post
 title: "Bash Scripting and Automation: From Basics to Advanced Techniques"
 date: 2025-03-10 12:00:00 +0600
-categories: [English, Development, DevOps]
-tags: [bash, scripting, automation, shell, linux, devops, system-administration, command-line]
+categories: ["Current Career", Software]
+tags: [bash, automation, devops]
 author: dadishimwe
 ---
 

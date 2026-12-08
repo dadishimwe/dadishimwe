@@ -2,8 +2,8 @@
 layout: post
 title:  "Never Lose Connection Again: My Experience with Peplink Bonding and Traffic Monitoring"
 date:   2025-04-05 11:30:00 +0600
-categories: [Networking, Technology]
-tags: [peplink, speedfusion, bonding, traffic monitoring, internet reliability, networking]
+categories: ["Current Career", Networking]
+tags: [peplink, speedfusion, networking]
 author: dadishimwe
 ---
 

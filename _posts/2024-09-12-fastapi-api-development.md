@@ -1,8 +1,8 @@
 ---
 title: FastAPI - The Future of High-Performance API Development? 🚀
 date: 2024-09-16 17:00 +0200
-categories: [English, Programming]
-tags: [programming, backend-development, tech-talk, python, flask, fastapi, django, machine-learning]
+categories: ["Current Career", Software]
+tags: [python, fastapi, django]
 author: dadishimwe
 ---
 

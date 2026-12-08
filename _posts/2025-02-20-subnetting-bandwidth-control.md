@@ -2,8 +2,8 @@
 layout: post
 title: "Subnetting, Bandwidth Control, and Network Use Cases: A Practical Guide"
 date: 2025-02-20 16:00:00 +0600
-categories: [English, Networking, Infrastructure]
-tags: [subnetting, bandwidth-control, networking, infrastructure, cidr, qos, network-design, ip-addressing, routing]
+categories: ["Current Career", Networking]
+tags: [networking, subnetting]
 author: dadishimwe
 ---
 

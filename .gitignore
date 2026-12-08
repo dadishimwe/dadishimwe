@@ -22,3 +22,6 @@ assets/js/dist
 
 .DS_Store
 */.DS_Store
+
+# Local planning (not for remote)
+BLOG_IMPROVEMENT_PLAN.md

@@ -1,8 +1,8 @@
 ---
 title: Flask vs. FastAPI, Which Should You Choose?
 date: 2024-09-16 17:00 +0200
-categories: [English, Programming]
-tags: [programming, backend-development, tech-talk, python, flask, fastapi]
+categories: ["Current Career", Software]
+tags: [python, flask, fastapi]
 author: dadishimwe
 ---
 

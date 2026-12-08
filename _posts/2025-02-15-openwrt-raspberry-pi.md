@@ -2,8 +2,8 @@
 layout: post
 title:  "Building a Super-Router: My Adventure with OpenWRT on a Raspberry Pi"
 date:   2025-02-15 10:00:00 +0600
-categories: [Networking, DIY]
-tags: [openwrt, raspberry pi, router, networking, diy, custom firmware]
+categories: ["Current Career", Networking]
+tags: [openwrt, raspberry-pi, networking]
 author: dadishimwe
 ---
 

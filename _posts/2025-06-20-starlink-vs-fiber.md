@@ -2,8 +2,8 @@
 layout: post
 title:  "Starlink vs. Fiber: My Epic Battle for Bandwidth"
 date:   2025-06-20 14:00:00 +0600
-categories: [Networking, Technology]
-tags: [starlink, fiber internet, internet speed, bandwidth, rural internet, networking]
+categories: ["Current Career", Networking]
+tags: [starlink, networking]
 author: dadishimwe
 ---
 
