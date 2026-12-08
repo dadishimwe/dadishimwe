@@ -3,6 +3,7 @@ title: From Idea to MVP - Building Rwanda's First Comprehensive Real Estate Plat
 date: 2025-09-14 10:00 +0200
 categories: ["Personal Projects", Murugo]
 tags: [murugo, laravel]
+project: murugo-real-estate
 author: dadishimwe
 ---
 

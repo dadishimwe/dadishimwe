@@ -3,6 +3,7 @@ title: Property Management Hell - How We Solved the Array-to-String Conversion N
 date: 2025-10-02 10:00 +0200
 categories: ["Personal Projects", Murugo]
 tags: [murugo, laravel]
+project: murugo-real-estate
 author: dadishimwe
 ---
 

@@ -4,6 +4,7 @@ title:  "Building a Super-Router: My Adventure with OpenWRT on a Raspberry Pi"
 date:   2025-02-15 10:00:00 +0600
 categories: ["Current Career", Networking]
 tags: [openwrt, raspberry-pi, networking]
+project: networking-projects
 author: dadishimwe
 ---
 

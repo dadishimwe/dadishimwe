@@ -9,17 +9,17 @@ theme: jekyll-theme-chirpy
 lang: en
 
 # Change to your timezone › https://kevinnovak.github.io/Time-Zone-Picker
-timezone: Asia/Dhaka
+timezone: Africa/Kigali
 
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
 title: Dadi Ishimwe # the main title
 
-tagline: Full Stack Developer & Digital Architect # it will display as the sub-title
+tagline: Network & systems engineer building connectivity, software and robots from Kigali # it will display as the sub-title
 
 description: >- # used by seo meta and the atom feed
-  Full Stack Developer and Network Engineer specializing in web development, networking infrastructure, data science, and innovative technology solutions. Explore projects, tutorials, and insights on OpenWRT, Peplink, Starlink, Python, FastAPI, and more.
+  Security network engineer and software engineer in Kigali. Documenting multi-WAN infrastructure, Starlink and Peplink deployments, SmartView telemetry, open-source work, and the platforms I build.
 
 # Fill in the protocol & hostname for your site.
 # e.g. 'https://username.github.io', note that it does not end with a '/'.

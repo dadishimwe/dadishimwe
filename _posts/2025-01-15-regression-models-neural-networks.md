@@ -4,6 +4,7 @@ title: "Regression Models and Neural Networks: A Comprehensive Guide"
 date: 2025-01-15 14:00:00 +0600
 categories: [Learning, Datacents]
 tags: [machine-learning, python, data-science]
+project: datacents-p2p-lending
 author: dadishimwe
 ---
 

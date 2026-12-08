@@ -4,6 +4,7 @@ title: "Bash Scripting and Automation: From Basics to Advanced Techniques"
 date: 2025-03-10 12:00:00 +0600
 categories: ["Current Career", Software]
 tags: [bash, automation, devops]
+project: bash-web-server
 author: dadishimwe
 ---
 

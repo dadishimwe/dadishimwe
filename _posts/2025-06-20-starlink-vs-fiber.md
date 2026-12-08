@@ -4,6 +4,7 @@ title:  "Starlink vs. Fiber: My Epic Battle for Bandwidth"
 date:   2025-06-20 14:00:00 +0600
 categories: ["Current Career", Networking]
 tags: [starlink, networking]
+project: networking-projects
 author: dadishimwe
 ---
 

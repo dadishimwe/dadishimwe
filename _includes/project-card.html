@@ -1,0 +1,42 @@
+{% comment %}
+  Expects: project (a document from site.projects)
+{% endcomment %}
+<article class="project-card">
+  <a class="project-card__media" href="{{ project.url | relative_url }}">
+    {% if project.cover and project.cover != '' %}
+      <img
+        src="{{ project.cover | relative_url }}"
+        alt="{{ project.title }}"
+        width="640"
+        height="360"
+        loading="lazy"
+        decoding="async"
+      >
+    {% else %}
+      <span class="project-card__placeholder" aria-hidden="true"></span>
+    {% endif %}
+  </a>
+  <div class="project-card__body">
+    <div class="project-card__meta">
+      {% if project.status %}
+        <span class="project-card__status project-card__status--{{ project.status }}">{{ project.status }}</span>
+      {% endif %}
+      {% if project.year %}
+        <span class="project-card__year">{{ project.year }}</span>
+      {% endif %}
+    </div>
+    <h3 class="project-card__title">
+      <a href="{{ project.url | relative_url }}">{{ project.title }}</a>
+    </h3>
+    {% if project.summary %}
+      <p class="project-card__summary">{{ project.summary }}</p>
+    {% endif %}
+    {% if project.stack %}
+      <ul class="project-card__stack">
+        {% for item in project.stack limit: 5 %}
+          <li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  </div>
+</article>
