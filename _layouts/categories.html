@@ -33,7 +33,6 @@ layout: page
     {% assign sub_categories_size = sub_categories | size %}
 
   <div class="card categories">
-    <!-- top-category -->
     <div id="{{ HEAD_PREFIX }}{{ group_index }}"
       class="card-header d-flex justify-content-between hide-border-bottom">
       <span>
@@ -42,7 +41,6 @@ layout: page
         {% capture _category_url %}/categories/{{ category_name | slugify | url_encode }}/{% endcapture %}
         <a href="{{ _category_url | relative_url }}" class="ml-1 mr-2">{{ category_name }}</a>
 
-        <!-- content count -->
         {% assign top_posts_size = site.categories[category_name] | size %}
         <span class="text-muted small font-weight-light">
           {% if sub_categories_size > 0 %}
@@ -58,8 +56,7 @@ layout: page
         </span>
       </span>
 
-      <!-- arrow -->
-      {% if sub_categories_size > 0%}
+      {% if sub_categories_size > 0 %}
       <a href="#{{ LIST_PREFIX }}{{ group_index }}" data-toggle="collapse"
         aria-expanded="true" aria-label="{{ HEAD_PREFIX }}{{ group_index }}-trigger"
         class="category-trigger hide-border-bottom">
@@ -71,31 +68,51 @@ layout: page
       </span>
       {% endif %}
 
-    </div> <!-- .card-header -->
+    </div>
 
-    <!-- Sub-categories -->
     {% if sub_categories_size > 0 %}
     <div id="{{ LIST_PREFIX }}{{ group_index }}" class="collapse show" aria-expanded="true">
       <ul class="list-group">
         {% for sub_category in sub_categories %}
-        <li class="list-group-item">
-          <i class="far fa-folder fa-fw"></i>
-
-          {% capture _sub_ctg_url %}/categories/{{ sub_category | slugify | url_encode }}/{% endcapture %}
-          <a href="{{ _sub_ctg_url | relative_url }}" class="ml-1 mr-2">{{ sub_category }}</a>
-
-          {% assign posts_size = site.categories[sub_category] | size %}
-          <span class="text-muted small font-weight-light">
-            {{ posts_size }}
-            {% if posts_size == 1 %}post{% else %}{{ site.data.locales[lang].categories.post_measure }}{% endif %}
-          </span>
+          {% assign sub_id = LIST_PREFIX | append: group_index | append: '-' | append: forloop.index0 %}
+          {% assign sub_posts = site.categories[sub_category] | sort: "date" %}
+          {% assign posts_size = sub_posts | size %}
+        <li class="list-group-item category-sub">
+          <div class="category-sub__head d-flex justify-content-between align-items-center">
+            <span>
+              <i class="far fa-folder fa-fw"></i>
+              {% capture _sub_ctg_url %}/categories/{{ sub_category | slugify | url_encode }}/{% endcapture %}
+              <a href="{{ _sub_ctg_url | relative_url }}" class="ml-1 mr-2">{{ sub_category }}</a>
+              <span class="text-muted small font-weight-light">
+                {{ posts_size }}
+                {% if posts_size == 1 %}post{% else %}{{ site.data.locales[lang].categories.post_measure }}{% endif %}
+              </span>
+            </span>
+            <a href="#{{ sub_id }}" data-toggle="collapse"
+              aria-expanded="false" aria-controls="{{ sub_id }}"
+              class="category-trigger category-sub__toggle hide-border-bottom collapsed">
+              <i class="fas fa-fw fa-angle-right"></i>
+            </a>
+          </div>
+          <div id="{{ sub_id }}" class="collapse category-sub__posts" aria-expanded="false">
+            <ul class="category-post-list">
+              {% for post in sub_posts %}
+                {% if post.categories[0] == category_name and post.categories[1] == sub_category %}
+                <li>
+                  <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+                  <time class="text-muted" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %e, %Y" }}</time>
+                </li>
+                {% endif %}
+              {% endfor %}
+            </ul>
+          </div>
         </li>
         {% endfor %}
       </ul>
     </div>
     {% endif %}
 
-  </div> <!-- .card -->
+  </div>
 
     {% assign group_index = group_index | plus: 1 %}
 

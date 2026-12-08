@@ -16,6 +16,29 @@ category: Personal Projects
 
 Drone 1 is a hand-built fixed-wing remote-controlled aircraft: white foam airframe, V-tail ruddervators, ailerons, scavenged DC motors, and lithium-ion packs. The project started as a spark after seeing Zipline hardware on a school trip, became real when Emmanuel Ngarukiyimana began the build, and was proven (and broken) across five consecutive July mornings in 2024.
 
+<div class="project-shots">
+  <figure class="post-figure post-figure--landscape">
+    <img src="/assets/img/posts/drone-1/drone_shot_1.webp" alt="Drone 1 airframe overview" width="1600" height="1200" loading="eager" decoding="async">
+    <figcaption>Airframe overview after the redesign week</figcaption>
+  </figure>
+  <figure class="post-figure post-figure--landscape">
+    <img src="/assets/img/posts/drone-1/build_5.webp" alt="Drone 1 on the bench during build" width="1600" height="1200" loading="lazy" decoding="async">
+    <figcaption>Bench build — foam, wood braces, and control wiring</figcaption>
+  </figure>
+  <figure class="post-figure post-figure--landscape">
+    <img src="/assets/img/posts/drone-1/day_2of2.webp" alt="Rear motor mount and aluminum propeller" width="1600" height="1199" loading="lazy" decoding="async">
+    <figcaption>Day Two: motor moved aft with an aluminum propeller</figcaption>
+  </figure>
+  <figure class="post-figure post-figure--landscape">
+    <img src="/assets/img/posts/drone-1/day_5of3.webp" alt="Drone 1 in later flight" width="1600" height="890" loading="lazy" decoding="async">
+    <figcaption>Later flight after the five-day campaign</figcaption>
+  </figure>
+  <figure class="post-figure post-figure--landscape">
+    <img src="/assets/img/posts/drone-1/group-sunrise.webp" alt="Team with Drone 1 at sunrise" width="1600" height="1200" loading="lazy" decoding="async">
+    <figcaption>Sunrise testing with Emmanuel</figcaption>
+  </figure>
+</div>
+
 ## Design snapshot
 
 | Area | Choice |
