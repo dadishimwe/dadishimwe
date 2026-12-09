@@ -2,7 +2,7 @@
 title: "What the data taught us (analysis, XGBoost, and SHAP)"
 date: 2025-07-21 10:00:00 +0200
 categories: [Learning, Datacents]
-tags: [machine-learning, xgboost, shap, credit-risk, python, scikit-learn]
+tags: [machine-learning, xgboost, shap, explainability, credit-risk, fintech, python, scikit-learn]
 project: datacents-p2p-lending
 series: datacents
 image:

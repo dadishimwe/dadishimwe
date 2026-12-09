@@ -2,7 +2,7 @@
 title: "Who we were talking to, and how we reached them"
 date: 2025-08-11 10:00:00 +0200
 categories: [Learning, Datacents]
-tags: [machine-learning, data-science, shap, ux]
+tags: [machine-learning, data-science, shap, explainability, ux]
 project: datacents-p2p-lending
 series: datacents
 image:

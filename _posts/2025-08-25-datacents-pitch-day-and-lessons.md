@@ -2,7 +2,7 @@
 title: "Pitch day & what we’d do differently"
 date: 2025-08-25 10:00:00 +0200
 categories: [Learning, Datacents]
-tags: [machine-learning, data-science, collaboration]
+tags: [machine-learning, data-science, collaboration, explainability]
 project: datacents-p2p-lending
 series: datacents
 image:
