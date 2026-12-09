@@ -2,10 +2,12 @@
 layout: post
 title: "Regression Models and Neural Networks: A Comprehensive Guide"
 date: 2025-01-15 14:00:00 +0600
-categories: [Learning, Datacents]
+categories: [Learning, MIT Emerging Talent]
 tags: [machine-learning, python, data-science]
-project: datacents-p2p-lending
 author: dadishimwe
+permalink: /posts/regression-models-neural-networks/
+summary: >-
+  Background tutorial on regression and neural nets — skills reading, not part of the DataCents project series.
 ---
 
 🧠 **Regression Models and Neural Networks: A Comprehensive Guide** 📊
