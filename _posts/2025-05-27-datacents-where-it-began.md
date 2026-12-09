@@ -16,14 +16,10 @@ summary: >-
 
 Every team project needs a reason to care before it has a dataset. DataCents started as Group 15 in the MIT Emerging Talent Collaborative Data Science Project (ET6): six people, shared milestones from late May through August 2025, and a mandate to pick a real problem we could study with data — then communicate the answer to someone who could act on it.
 
-<figure class="post-figure post-figure--landscape">
-  <img src="/assets/img/posts/datacents/datacents-logo.webp" alt="DataCents logo" width="800" height="630" loading="eager" decoding="async">
-  <figcaption>Brand mark we used across the repo and pitch materials</figcaption>
-</figure>
-
-<figure class="post-figure post-figure--landscape">
-  <img src="/assets/img/posts/datacents/datacents-logo-alt.webp" alt="DataCents alternate logo on dark background" width="800" height="742" loading="lazy" decoding="async">
-  <figcaption>Dark variant — same mark for slides and night-mode surfaces</figcaption>
+<figure class="post-figure post-figure--logo-pair">
+  <img src="/assets/img/posts/datacents/datacents-logo.webp" alt="DataCents logo" width="160" height="126" loading="eager" decoding="async">
+  <img src="/assets/img/posts/datacents/datacents-logo-alt.webp" alt="DataCents alternate logo on dark background" width="160" height="148" loading="lazy" decoding="async">
+  <figcaption>Brand marks for the repo and pitch materials (light + dark)</figcaption>
 </figure>
 
 ## Why this program mattered

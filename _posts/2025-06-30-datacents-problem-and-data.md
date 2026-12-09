@@ -24,8 +24,8 @@ Secondary cuts: which classifiers fit resolved loans; how grade, `int_rate`, DTI
 
 We dropped BNPL surveys and crypto brainstorms when **public, reproducible loan-level outcomes** were missing. Constraint stack: six people, time zones, no private partner data → Lending Club accepted loans (2007–2018 Q4) via the public Kaggle mirror.
 
-<figure class="post-figure post-figure--landscape">
-  <img src="/assets/img/posts/datacents/datacents-logo.webp" alt="DataCents logo" width="800" height="630" loading="eager" decoding="async">
+<figure class="post-figure post-figure--logo">
+  <img src="/assets/img/posts/datacents/datacents-logo.webp" alt="DataCents logo" width="160" height="126" loading="eager" decoding="async">
   <figcaption>DataCents — decoding financial patterns</figcaption>
 </figure>
 
