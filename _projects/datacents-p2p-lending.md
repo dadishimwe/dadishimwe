@@ -7,7 +7,8 @@ year: 2025
 role: Co-author & ML engineer (Group 15, MIT Emerging Talent)
 summary: Collaborative ET research on P2P credit risk — 2M+ Lending Club loans, XGBoost (~0.72 ROC AUC), and a SHAP explainability dashboard.
 stack: [python, xgboost, pandas, shap, scikit-learn, machine-learning]
-cover: /assets/img/projects/datacents.webp
+cover: /assets/img/posts/datacents/dashboard-risk.webp
+hide_cover: true
 repo: https://github.com/MIT-Emerging-Talent/ET6-CDSP-group-15-repo
 demo: https://datacents2.vercel.app/
 featured: true

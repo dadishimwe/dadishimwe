@@ -7,7 +7,7 @@ project: datacents-p2p-lending
 series: datacents
 image:
   path: /assets/img/thumbs/datacents-cover.webp
-  alt: "DataCents project cover"
+  alt: "DataCents logo"
 author: dadishimwe
 permalink: /posts/datacents-team-and-mentors/
 summary: >-
