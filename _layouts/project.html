@@ -3,7 +3,7 @@ layout: page
 ---
 
 <article class="project-page">
-  {% if page.cover and page.cover != '' %}
+  {% if page.cover and page.cover != '' and page.hide_cover != true %}
   <div class="project-page__cover">
     <img
       src="{{ page.cover | relative_url }}"
