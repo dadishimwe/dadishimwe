@@ -2,7 +2,7 @@
 title: "Problem + data: naming the question and modeling Lending Club"
 date: 2025-06-30 10:00:00 +0200
 categories: [Learning, Datacents]
-tags: [machine-learning, data-science, credit-risk, python, pandas]
+tags: [machine-learning, data-science, credit-risk, fintech, python, pandas]
 project: datacents-p2p-lending
 series: datacents
 image:
