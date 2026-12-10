@@ -974,6 +974,59 @@ html[data-mode="dark"] .resume-logo {
   white-space: nowrap;
 }
 
+/* —— Mermaid diagrams —— */
+.post-content .mermaid,
+.project-page__content .mermaid {
+  margin: 1.25rem 0 1.5rem;
+  padding: 1rem 0.75rem;
+  overflow-x: auto;
+  text-align: center;
+  background: color-mix(in srgb, var(--main-bg) 92%, var(--main-border-color));
+  border: 1px solid var(--main-border-color);
+  border-radius: 0.45rem;
+}
+
+.post-content .mermaid svg,
+.project-page__content .mermaid svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* —— Integration logo strip —— */
+.integration-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  margin: 1rem 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.integration-logos li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+  color: var(--text-muted-color);
+  font-size: 0.88rem;
+  font-weight: 550;
+}
+
+.integration-logos img,
+.integration-logos svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  display: block;
+  color: var(--text-muted-color);
+}
+
+.project-shots-note {
+  margin: 0.5rem 0 1.25rem;
+  font-size: 0.9rem;
+  color: var(--text-muted-color);
+}
+
 /* —— Project shot grid —— */
 .project-shots {
   display: grid;
