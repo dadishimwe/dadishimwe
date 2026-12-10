@@ -297,14 +297,14 @@ images:
     alt: "Drone 1 on the bench"
     caption: "Foam, wood braces, and control wiring during assembly."
 
-  - id: tech-smartview
-    src: /assets/img/gallery/tech-smartview.webp
-    thumb: /assets/img/gallery/thumbs/tech-smartview.webp
+  - id: tech-hybrid-wan-ops
+    src: /assets/img/gallery/tech-hybrid-wan-ops.webp
+    thumb: /assets/img/gallery/thumbs/tech-hybrid-wan-ops.webp
     width: 992
     height: 913
     tag: tech
-    alt: "SmartView telemetry"
-    caption: "Network telemetry and usage reporting platform."
+    alt: "Hybrid WAN ops telemetry"
+    caption: "Network telemetry and usage reporting for hybrid WANs."
 
   - id: tech-starlink
     src: /assets/img/gallery/tech-starlink.webp

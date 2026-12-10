@@ -55,6 +55,31 @@
   </script>
 {% endif %}
 
+{% if page.mermaid %}
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    document.querySelectorAll('pre code.language-mermaid, code.language-mermaid').forEach((code) => {
+      const pre = code.closest('pre') || code.parentElement;
+      if (!pre || pre.dataset.mermaidReady === '1') return;
+      pre.dataset.mermaidReady = '1';
+      const graph = document.createElement('div');
+      graph.className = 'mermaid';
+      graph.textContent = code.textContent;
+      pre.replaceWith(graph);
+    });
+    const themeMode = document.documentElement.getAttribute('data-mode');
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const dark = themeMode === 'dark' || (!themeMode && prefersDark);
+    mermaid.initialize({
+      startOnLoad: false,
+      theme: dark ? 'dark' : 'default',
+      securityLevel: 'loose',
+      fontFamily: 'inherit'
+    });
+    await mermaid.run({ querySelector: '.mermaid' });
+  </script>
+{% endif %}
+
 <!-- commons -->
 
 <script src="https://cdn.jsdelivr.net/combine/npm/popper.js@1.16.1,npm/bootstrap@4/dist/js/bootstrap.min.js"></script>

@@ -16,7 +16,7 @@
 
 ## About
 
-Security network engineer and software engineer in **Kigali, Rwanda**. By day I design multi-WAN, Starlink, Peplink, and Fortinet networks at **Zuba Broadband**. By night I build platforms like SmartView, contribute to OpenWrt and Meshtastic, and write down what I learn.
+Security network engineer and software engineer in **Kigali, Rwanda**. By day I design multi-WAN, Starlink, Peplink, and Fortinet networks for a connectivity provider. By night I build a hybrid WAN ops platform, contribute to OpenWrt and Meshtastic, and write down what I learn.
 
 ```ts
 const dadi = {
@@ -68,7 +68,7 @@ const dadi = {
 
 | Project | What it is | Links |
 |---------|------------|-------|
-| **SmartView** | Starlink / Peplink telemetry and usage reporting for network ops | [Write-up](https://blog.dadishimwe.com/projects/smartview/) |
+| **Hybrid WAN ops** | Starlink / Peplink / UniFi telemetry, tickets, and Vigil orchestration | [Write-up](https://blog.dadishimwe.com/projects/hybrid-network-ops/) |
 | **Murugo** | Real-estate / property platform work documented as a product log | [Write-up](https://blog.dadishimwe.com/projects/murugo-real-estate/) |
 | **Drone 1** | Fixed-wing foam RC aircraft — build notes and five-day flight tests | [Project](https://blog.dadishimwe.com/projects/drone-1/) · [Series](https://blog.dadishimwe.com/) |
 | **Networking field notes** | OpenWrt, Peplink bonding, Starlink vs fibre, subnetting | [Collection](https://blog.dadishimwe.com/projects/networking-projects/) |
@@ -84,7 +84,7 @@ Open source touchpoints: **OpenWrt** (mwan3 reliability) and **Meshtastic** (off
 
 ```yaml
 working_on:
-  - Multi-WAN and telemetry platforms at Zuba Broadband
+  - Multi-WAN and hybrid WAN ops platforms (professional)
   - Field notes on the blog (networking, builds, aviation)
   - Small systems tools (packet/inspect, link monitoring)
 
