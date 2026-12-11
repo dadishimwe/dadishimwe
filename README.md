@@ -6,7 +6,7 @@
 
 [![Website](https://img.shields.io/badge/Website-dadishimwe.com-00D4AA?style=for-the-badge)](https://www.dadishimwe.com)
 [![Blog](https://img.shields.io/badge/Blog-blog.dadishimwe.com-00D4AA?style=for-the-badge)](https://blog.dadishimwe.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-dadishimwe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dadishimwe)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-dadishimwe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dadi-ishimwe-473a50275)
 [![GitHub](https://img.shields.io/badge/GitHub-dadishimwe-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dadishimwe)
 [![Profile views](https://komarev.com/ghpvc/?username=dadishimwe&label=Profile%20views&color=00d4aa&style=for-the-badge)](https://github.com/dadishimwe)
 
@@ -106,7 +106,7 @@ ask_me_about:
 
 [![Website](https://img.shields.io/badge/-Website-00D4AA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.dadishimwe.com)
 [![Blog](https://img.shields.io/badge/-Blog-00D4AA?style=for-the-badge&logo=rss&logoColor=white)](https://blog.dadishimwe.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dadishimwe)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dadi-ishimwe-473a50275)
 [![X](https://img.shields.io/badge/-X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/dadishimwe)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dadishimwe0@gmail.com)
 
