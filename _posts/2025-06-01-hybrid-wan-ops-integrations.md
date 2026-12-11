@@ -46,22 +46,48 @@ flowchart LR
 
 ## Starlink
 
-Service-line metadata sync was the easy win. **Usage** was not. Provider usage endpoints are sensitive to billing-cycle parameters: ask for the wrong window and you can get an authenticated, empty payload that looks like “everyone used zero.” The lasting lesson: treat usage sync as a contract against billing cycles, log empty successes as suspicious, and compare parsing against known-good client code before blaming the database.
+Service-line metadata sync was the easy win. **Usage** was not. Provider usage endpoints are sensitive to billing-cycle parameters: ask for the wrong window and you can get an authenticated, empty payload that looks like “everyone used zero.”
+
+```mermaid
+flowchart TB
+  ask[Ask usage API] --> ok{HTTP 200?}
+  ok -->|no| fail[Hard failure / retry]
+  ok -->|yes| rows{Rows present?}
+  rows -->|no| suspect[Suspicious empty success]
+  rows -->|yes| store[Upsert usage facts]
+  suspect --> log[Log and alert]
+  suspect --> ui[UI shows unsynced not zero]
+```
+
+The lasting lesson: treat usage sync as a **contract against billing cycles**, log empty successes as suspicious, and compare parsing against known-good fixtures before blaming the database.
 
 ## Peplink
 
-Device inventory and client discovery can succeed while per-device bandwidth returns “no usage records” for an entire fleet. Iteration is often per device (org → group → device), not one bulk call. DPI and client counts are useful for ops narratives; they still need clear “unsynced vs measured zero” semantics in the UI so operators do not trust a blank as a clean bill of health.
+Device inventory and client discovery can succeed while per-device bandwidth returns “no usage records” for an entire fleet. Iteration is often per device (org → group → device), not one bulk call.
+
+| Path | Typical shape | Failure mode |
+|------|---------------|--------------|
+| Inventory | Org / group / device walk | Partial fleet if one group 404s |
+| Clients / DPI | Per device | Blank ≠ healthy |
+| Usage | Per device, time window | Empty success if window wrong |
+
+DPI and client counts are useful for ops narratives; they still need clear **“unsynced vs measured zero”** semantics in the UI so operators do not trust a blank as a clean bill of health.
 
 ## UniFi
 
 UniFi fills the campus-side story — sites and controllers that sit behind the WAN edge. The integration priority was **context next to WAN telemetry**, not replacing UniFi’s own management plane. Same tenancy rules: a company portal only sees its sites.
 
-## Implementation notes
+## What broke
+
+A “green” sync job wrote zeros (or nothing) for a whole reseller fleet after a cycle-boundary change. The UI looked calm. Customers were not. The bug was not PostgreSQL — it was trusting HTTP 200 without treating emptiness as a first-class signal.
+
+## How we fixed the thinking
 
 - Encrypt provider credentials at rest; never log tokens.  
 - Idempotent upserts on provider IDs so retries do not duplicate fleet rows.  
 - Prefer reading stored snapshots in the UI; live fetches stay opt-in where latency or rate limits hurt.  
-- Alert and report jobs consume the same tables the console shows — one truth.
+- Alert and report jobs consume the **same tables** the console shows — one truth.  
+- Golden fixtures for usage payloads before inventing more schema.
 
 When the fleet view is honest, the next pressure is human: tickets when something is wrong.
 

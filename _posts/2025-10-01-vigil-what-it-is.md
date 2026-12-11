@@ -42,7 +42,7 @@ flowchart LR
 
 ## How this mini-series fits
 
-The [main hybrid WAN ops series](/projects/hybrid-network-ops/) covers tenancy, integrations, and tickets. These three posts zoom into Vigil: tools and guardrails, then architecture.
+The [main hybrid WAN ops series](/projects/hybrid-network-ops/) covers tenancy, integrations, tickets, and later production hardening (outbound mail, deep links, assignment). These three posts zoom into Vigil: tools and guardrails, then architecture. Vigil still commits through the same ticket APIs — it does not replace them.
 
 ---
 

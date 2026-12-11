@@ -25,6 +25,8 @@ Early workflows looked familiar to anyone who has run multi-site connectivity:
 
 That works for five sites. It lies at fifty. Provider APIs already know the answers; humans were the slow, lossy cache.
 
+The cost was not only time. It was **trust**: a customer hears “you are under plan” from a sheet that used the wrong cycle window, while the provider portal quietly disagrees. Ops people stop believing their own tools.
+
 ## What “success” meant
 
 Before the first multi-tenant cut, success was concrete:
@@ -34,8 +36,6 @@ Before the first multi-tenant cut, success was concrete:
 3. Portals that matched who was asking (platform, reseller, company)  
 4. A path to tickets and later AI assistance without forking the data model  
 
-The stack settled on Flask + Jinja for the console, PostgreSQL for durable state, Redis + Celery for sync and scheduled work, Docker for deploy shape. Fancy SPA chrome could wait; correctness under ops pressure could not.
-
 ```mermaid
 flowchart LR
   sheets[Spreadsheets and portal hopping] --> apis[Provider APIs]
@@ -44,9 +44,35 @@ flowchart LR
   console --> jobs[Background sync and reports]
 ```
 
+## Why Flask + Jinja first (not a SPA)
+
+The first customers of this console were operators under pressure, not product designers. A server-rendered console meant:
+
+- One deploy shape (Docker + Gunicorn) without a separate frontend release train  
+- Templates that could share tenancy helpers with APIs  
+- Fast iteration on tables, filters, and ticket threads  
+
+A polished SPA can come later. **Wrong usage numbers with a beautiful chart** still fail the job. PostgreSQL as system of record, Redis + Celery for sync and scheduled work, Docker for the same shape in staging and production — that was enough scaffolding to ship vertical slices.
+
+## What broke early
+
+The first “it works on my laptop” demos collapsed under three boring realities:
+
+1. **Provider APIs are not spreadsheets.** Authenticated empty payloads look like success.  
+2. **Who is asking matters more than which widget you render.** A company user must never see a sibling company’s line.  
+3. **Sync cannot sit in the request path.** A Peplink org walk can take minutes; the page must not.
+
+Those three failures became the first three design pillars: billing-cycle contracts, hostname tenancy, and workers that own provider I/O.
+
+## How we fixed the thinking
+
+Stop asking “can we show a dashboard?” Start asking “what is the single source of truth after refresh, and who is allowed to see it?” Everything else — tickets, Vigil, branded email — hangs off that answer.
+
 ## What this series is
 
-This arc is the build narrative: tenancy, integrations, tickets, and lessons. Vigil — the AI orchestration layer — has its [own mini-series](/posts/vigil-what-it-is/) under AI. Field notes on Peplink bonding and Starlink vs fibre stay in [Networking Projects](/projects/networking-projects/).
+**Foundation arc:** tenancy, integrations, tickets, and lessons.  
+**Hardening arc:** outbound email in workers, tenant deep links, assignment/routing.  
+**Vigil** has its [own mini-series](/posts/vigil-what-it-is/). Field notes on Peplink bonding and Starlink vs fibre stay in [Networking Projects](/projects/networking-projects/).
 
 Project hub: [Hybrid WAN ops platform](/projects/hybrid-network-ops/).
 

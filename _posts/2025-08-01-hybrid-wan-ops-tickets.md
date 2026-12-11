@@ -33,6 +33,10 @@ flowchart TB
   auto[Automation events] --> thread
 ```
 
+## Departments and routing (preview)
+
+Tickets can attach to a **department** (finance, tech support, …) via keyword routing when a client opens a case. An **assignee** usually appears later, when a human takes the work. Client create almost never picks a person — the ticket did not exist yet. Full story: [Assignment and routing](/posts/hybrid-wan-ops-assignment-routing/).
+
 ## Automation without leaking
 
 Automation can acknowledge openings, nudge stale tickets, or post system events into the thread. Rules of thumb that stuck:
@@ -42,6 +46,10 @@ Automation can acknowledge openings, nudge stale tickets, or post system events 
 3. Idempotent “we already said this” checks beat duplicate welcome spam.  
 4. Soft-delete and audit trails matter more once legal and customer trust enter the chat.
 
+## Who gets “new ticket” email?
+
+The first notify design fell back to “every staff user who can view tickets.” That feels helpful until a shared mailbox and twenty agents all get the same blast. The better rule: **ops inbox** (Graph/SMTP from-address or an explicit notify list), plus department/assignee when present — never invent a staff directory. Deep dive: [Outbound email in workers](/posts/hybrid-wan-ops-outbound-email/).
+
 ## UX that ops will actually use
 
 Reseller side: full thread, sidebar metadata, assignees, status/priority controls. Company side: a calmer conversation view — subject, status, replies — with ticket info available without dumping internal fields. Breadcrumbs that show the ticket number (`Tickets / T-…`) sound cosmetic; they cut “which ticket is this?” noise in screen shares.
@@ -49,6 +57,15 @@ Reseller side: full thread, sidebar metadata, assignees, status/priority control
 ## APIs
 
 Ticket list/detail/comment endpoints sit behind the same hostname tenancy helper as the rest of the app. Company-scoped routes never accept a raw ticket ID from another tenant and “fix” later. RBAC (`tickets.manage` and friends) gates write paths after the tenant boundary holds.
+
+Conceptual shape (not a real module path):
+
+```text
+create_ticket(tenant, company, subject, body, author_company_user?)
+  → apply_routing(subject, body)   # may set department
+  → persist + optional public seed comment
+  → if author_company_user: enqueue ticket_created_email
+```
 
 Vigil can propose ticket actions later — but proposals still commit through these APIs. That boundary is the whole point of the [Vigil series](/posts/vigil-what-it-is/).
 
