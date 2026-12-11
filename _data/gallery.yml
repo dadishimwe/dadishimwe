@@ -314,3 +314,21 @@ images:
     tag: tech
     alt: "Starlink and fibre context"
     caption: "Connectivity work across satellite and terrestrial links."
+
+  - id: tech-robotic-arm
+    src: /assets/img/gallery/tech-robotic-arm.webp
+    thumb: /assets/img/gallery/thumbs/tech-robotic-arm.webp
+    width: 1600
+    height: 1200
+    tag: tech
+    alt: "Five-servo Raspberry Pi robotic arm on the bench"
+    caption: "Ongoing build — MG996R joints awaiting verified positional control."
+
+  - id: tech-robotic-arm-kit
+    src: /assets/img/gallery/tech-robotic-arm-kit.webp
+    thumb: /assets/img/gallery/thumbs/tech-robotic-arm-kit.webp
+    width: 1600
+    height: 1200
+    tag: tech
+    alt: "Robotic arm kit with Pi, PCA9685, and power distribution"
+    caption: "Full kit layout: arm, Pi, PCA9685, fused hub, bucks, and 12V supply."
