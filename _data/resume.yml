@@ -156,6 +156,7 @@ open_source:
 selected_project_slugs:
   - murugo-real-estate
   - drone-1
+  - robotic-arm
   - hybrid-network-ops
   - networking-projects
   - datacents-p2p-lending
