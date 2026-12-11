@@ -34,7 +34,7 @@ Everyone moved across research, data, modeling, docs, and presentation. Links ar
 
 | | Member | Often in the mix on… | Links |
 |---|--------|----------------------|-------|
-| <img src="/assets/img/posts/datacents/team/dadi.webp" alt="Dadi Ishimwe" width="48" height="48" style="border-radius:50%"> | **Dadi Ishimwe** | Exploration, prep, README, product | [GitHub](https://github.com/dadishimwe) · [LinkedIn](https://linkedin.com/in/dadishimwe) |
+| <img src="/assets/img/posts/datacents/team/dadi.webp" alt="Dadi Ishimwe" width="48" height="48" style="border-radius:50%"> | **Dadi Ishimwe** | Exploration, prep, README, product | [GitHub](https://github.com/dadishimwe) · [LinkedIn](https://www.linkedin.com/in/dadi-ishimwe-473a50275) |
 | <img src="/assets/img/posts/datacents/team/madiha.webp" alt="Madiha Malikzada" width="48" height="48" style="border-radius:50%"> | **Madiha Malikzada** | Datasets, cleaning, features | [GitHub](https://github.com/MadiMalik) · [LinkedIn](https://linkedin.com/in/madiha-malik) |
 | <img src="/assets/img/posts/datacents/team/charm.webp" alt="Myint Myat Zaw" width="48" height="48" style="border-radius:50%"> | **Myint Myat Zaw** | Collaboration docs, datasets, modeling | [GitHub](https://github.com/MyatCharm) · [LinkedIn](https://linkedin.com/in/myintmyatzaw) |
 | <img src="/assets/img/posts/datacents/team/noorelsalam.webp" alt="Noorelsalam Almakki" width="48" height="48" style="border-radius:50%"> | **Noorelsalam Almakki** | Exploration, visuals, analysis write-ups | [GitHub](https://github.com/NoorelsalamAlmakki) · [LinkedIn](https://linkedin.com/in/noorelsalamalmakki) |

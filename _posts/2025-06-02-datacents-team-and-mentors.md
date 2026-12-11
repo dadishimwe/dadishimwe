@@ -52,7 +52,7 @@ Ahmed helped early when the project was still finding its voice — README clari
 
 ### <img src="/assets/img/posts/datacents/team/dadi.webp" alt="Dadi Ishimwe" width="56" height="56" style="border-radius:50%; vertical-align:middle; margin-right:0.6rem"> And me — Dadi Ishimwe
 
-[GitHub](https://github.com/dadishimwe) · [LinkedIn](https://linkedin.com/in/dadishimwe)
+[GitHub](https://github.com/dadishimwe) · [LinkedIn](https://www.linkedin.com/in/dadi-ishimwe-473a50275)
 
 My own trail is all over exploration, prep, README, and the later product/comms side (dashboard, site, audience framing). I care about that slice, but it only worked because the others made the data and the collaboration real. Anything I write in this series as “we” is not a royal we — it is five other people who shipped with me.
 
