@@ -50,3 +50,5 @@ Hub: [Raspberry Pi robotic arm](/projects/robotic-arm/).
 ---
 
 **Previous:** [Pi or ESP32?](/posts/robotic-arm-controller-choice/)
+
+**Next:** [The MG996R mistake](/posts/robotic-arm-continuous-vs-positional-mistake/)

@@ -75,6 +75,7 @@ const dadi = {
 | **linux-packet-inspector** | Educational C11 AF_PACKET monitor (Ethernet → L4 summaries) | [Repo](https://github.com/dadishimwe/linux-packet-inspector) |
 | **linkpulse** | Connectivity / monitoring experiments | [Repo](https://github.com/dadishimwe/linkpulse) |
 | **Robotic arm** | Pi 4 + PCA9685 five-servo arm — power, I²C, positional-control hunt | [Write-up](https://blog.dadishimwe.com/projects/robotic-arm/) · [Repo](https://github.com/dadishimwe/robotic-arm) |
+| **Vision-guided teleop arm** | Weekend side build — remote HUD, fisheye CSI, Twingate, motion TRACK | [Write-up](https://blog.dadishimwe.com/projects/vision-guided-teleop-arm/) · [Repo](https://github.com/dadishimwe/robotic-arm) |
 
 Open source touchpoints: **OpenWrt** (mwan3 reliability) and **Meshtastic** (off-grid LoRa workflows).
 

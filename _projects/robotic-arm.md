@@ -119,3 +119,7 @@ Posts use `series: robotic-arm` (oldest → newest under Related posts):
 6. [Reviewing the code](/posts/robotic-arm-code-review/)  
 7. [Pi or ESP32?](/posts/robotic-arm-controller-choice/)  
 8. [Starting again with a better test](/posts/robotic-arm-better-test/)  
+9. [The MG996R mistake](/posts/robotic-arm-continuous-vs-positional-mistake/) — *side detour*  
+10. [Buying servos: CR vs positional](/posts/robotic-arm-buying-servos-guide/) — *side detour*  
+
+The weekend **vision-guided teleop** HUD (camera, [Twingate](https://www.twingate.com/), OpenCV TRACK) is a **separate project**, not chapter nine of this five-servo build: [Vision-guided teleop arm](/projects/vision-guided-teleop-arm/).
