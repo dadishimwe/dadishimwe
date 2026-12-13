@@ -5,8 +5,8 @@ layout: page
 
 {% include lang.html %}
 
-{% assign posts_asc = site.posts | sort: "date" %}
-{% assign posts_by_year = posts_asc | group_by_exp: "post", "post.date | date: '%Y'" %}
+{% assign posts_desc = site.posts | sort: "date" | reverse %}
+{% assign posts_by_year = posts_desc | group_by_exp: "post", "post.date | date: '%Y'" %}
 
 <div id="archives" class="archives-clean pl-xl-2">
 {% for year_group in posts_by_year %}

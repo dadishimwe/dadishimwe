@@ -31,6 +31,8 @@
     <p>{{ r.summary }}</p>
   </section>
 
+  {% include github-contributions.html %}
+
   <section class="resume__section" aria-labelledby="resume-experience">
     <h2 id="resume-experience">Experience</h2>
     {% for job in r.experience %}
