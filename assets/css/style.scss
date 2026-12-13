@@ -732,9 +732,9 @@ html[data-mode="dark"] .github-contrib,
 
 .github-contrib__months {
   display: grid;
-  grid-template-columns: repeat(var(--gh-week-count, 53), calc(var(--gh-cell-size) + var(--gh-cell-gap)));
+  grid-template-columns: repeat(var(--gh-week-count, 53), var(--gh-cell-size));
   gap: var(--gh-cell-gap);
-  margin-left: calc(1.35rem + var(--gh-cell-gap));
+  margin-left: calc(1.25rem + var(--gh-cell-gap));
   margin-bottom: 0.35rem;
   font-size: 0.72rem;
   color: var(--text-muted-color);
