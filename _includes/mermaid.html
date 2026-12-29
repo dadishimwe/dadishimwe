@@ -1,0 +1,24 @@
+<!--
+  mermaid-js loader (overrides the theme's, which pins Mermaid 8).
+  Keeps the theme's markup contract: the hidden source <pre> sits right before each
+  .mermaid div, and `mermaid` is global, so mode-toggle.html can re-render on theme change.
+-->
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+
+  document.querySelectorAll('pre > code.language-mermaid').forEach((code) => {
+    const pre = code.parentElement;
+    const graph = document.createElement('div');
+    graph.className = 'mermaid';
+    graph.textContent = code.textContent;
+    pre.classList.add('unloaded');
+    pre.after(graph);
+  });
+
+  const mode = document.documentElement.getAttribute('mode');
+  const dark = mode ? mode === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+  mermaid.initialize({ startOnLoad: false, theme: dark ? 'dark' : 'default' });
+  window.mermaid = mermaid;
+  await mermaid.run({ querySelector: '.mermaid' });
+</script>

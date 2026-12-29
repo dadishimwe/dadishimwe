@@ -1,5 +1,5 @@
 ---
-title: "Tenant deep links"
+title: "Fixing email deep links in a multi-tenant app with custom domains"
 date: 2025-11-25 10:00:00 +0200
 categories: [Current Career, Hybrid Network Ops]
 tags: [networking, multi-tenant, flask, python, saas]
@@ -65,6 +65,6 @@ Duplicating “build ticket URL” in two notify modules guarantees drift. One f
 
 ---
 
-**Previous:** [Outbound email in workers](/posts/hybrid-wan-ops-outbound-email/)
+**Previous:** [Sending ticket emails from Celery workers without a Flask login session](/posts/hybrid-wan-ops-outbound-email/)
 
-**Next:** [Assignment and routing](/posts/hybrid-wan-ops-assignment-routing/)
+**Next:** [Ticket assignment and keyword routing for a network support team](/posts/hybrid-wan-ops-assignment-routing/)

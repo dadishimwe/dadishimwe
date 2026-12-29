@@ -1,5 +1,5 @@
 ---
-title: "Starlink, Peplink, and UniFi integrations"
+title: "Syncing Starlink, Peplink, and UniFi APIs with Celery"
 date: 2025-06-01 10:00:00 +0200
 categories: [Current Career, Hybrid Network Ops]
 tags: [starlink, peplink, unifi, celery, postgresql, networking, apis]
@@ -93,6 +93,6 @@ When the fleet view is honest, the next pressure is human: tickets when somethin
 
 ---
 
-**Previous:** [Tenancy and portals](/posts/hybrid-wan-ops-tenancy/)
+**Previous:** [Designing multi-tenant access for a Starlink and Peplink console](/posts/hybrid-wan-ops-tenancy/)
 
-**Next:** [Tickets and ops workflow](/posts/hybrid-wan-ops-tickets/)
+**Next:** [Building tenant-safe support tickets into a network ops console](/posts/hybrid-wan-ops-tickets/)

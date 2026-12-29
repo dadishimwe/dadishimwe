@@ -1,5 +1,5 @@
 ---
-title: "Lessons from shipping under ops pressure"
+title: "Lessons from shipping a network ops platform under pressure"
 date: 2025-09-15 10:00:00 +0200
 categories: [Current Career, Hybrid Network Ops]
 tags: [networking, python, celery, multi-tenant, lessons]
@@ -50,9 +50,9 @@ flowchart LR
 
 Foundation pause ends here. The **production hardening** posts dig into failures that only showed up after real customers opened tickets:
 
-1. [Outbound email in workers](/posts/hybrid-wan-ops-outbound-email/) — Celery, Graph, and branded HTML  
-2. [Tenant deep links](/posts/hybrid-wan-ops-tenant-links/) — custom domain vs platform primary host  
-3. [Assignment and routing](/posts/hybrid-wan-ops-assignment-routing/) — departments, keywords, unassigned queue  
+1. [Sending ticket emails from Celery workers without a Flask login session](/posts/hybrid-wan-ops-outbound-email/) — Celery, Graph, and branded HTML  
+2. [Fixing email deep links in a multi-tenant app with custom domains](/posts/hybrid-wan-ops-tenant-links/) — custom domain vs platform primary host  
+3. [Ticket assignment and keyword routing for a network support team](/posts/hybrid-wan-ops-assignment-routing/) — departments, keywords, unassigned queue  
 
 Also:
 
@@ -64,6 +64,6 @@ UI screenshots will land on the hub once they are scrubbed. Until then, the diag
 
 ---
 
-**Previous:** [Tickets and ops workflow](/posts/hybrid-wan-ops-tickets/)
+**Previous:** [Building tenant-safe support tickets into a network ops console](/posts/hybrid-wan-ops-tickets/)
 
-**Next:** [Outbound email in workers](/posts/hybrid-wan-ops-outbound-email/)
+**Next:** [Sending ticket emails from Celery workers without a Flask login session](/posts/hybrid-wan-ops-outbound-email/)

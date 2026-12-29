@@ -10,7 +10,7 @@ stack: [openwrt, peplink, starlink, fortinet, raspberry-pi, networking]
 cover: /assets/img/projects/networking.jpg
 repo:
 demo:
-featured: true
+featured: false
 category: Current Career
 ---
 

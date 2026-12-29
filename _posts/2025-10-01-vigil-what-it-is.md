@@ -1,5 +1,5 @@
 ---
-title: "What Vigil is"
+title: "What Vigil is: an AI assistant for network operations"
 date: 2025-10-01 10:00:00 +0200
 categories: [Current Career, AI]
 tags: [ai, vigil, orchestration, networking, python]
@@ -46,4 +46,4 @@ The [main hybrid WAN ops series](/projects/hybrid-network-ops/) covers tenancy, 
 
 ---
 
-**Next:** [Tools, guardrails, and chat surfaces](/posts/vigil-tools-and-guardrails/)
+**Next:** [Guardrails for an AI ops assistant: tools, proposals, and chat surfaces](/posts/vigil-tools-and-guardrails/)

@@ -18,4 +18,4 @@ If you’re building something big, like an e-commerce website or a social media
 
 But here’s something I’ve been thinking about: **FastAPI**. I love it. It’s fast, efficient, and great for building APIs, even better than Flask in some cases! I’ll talk more about **Flask vs. FastAPI** in my next post.
 
-What do you prefer? **Django or Flask**? Let’s chat in the comments! And stay tuned for my thoughts on **Flask vs. FastAPI**! ⚡️
+What do you prefer? **Django or Flask**? Stay tuned for my thoughts on **Flask vs. FastAPI**! ⚡️

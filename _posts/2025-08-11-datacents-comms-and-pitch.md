@@ -6,7 +6,8 @@ tags: [machine-learning, data-science, shap, explainability, ux]
 project: datacents-p2p-lending
 series: datacents
 image:
-  path: /assets/img/thumbs/datacents-dashboard.webp
+  path: /assets/img/og/datacents-dashboard.jpg
+  thumb: /assets/img/thumbs/datacents-dashboard.webp
   alt: "DataCents default risk dashboard"
 author: dadishimwe
 permalink: /posts/datacents-comms-and-pitch/

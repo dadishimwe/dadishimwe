@@ -7,7 +7,7 @@
 | Source | GitHub repo `dadishimwe/dadishimwe` |
 | Build | `.github/workflows/pages-deploy.yml` (Jekyll + Chirpy on push to `main`) |
 | Host | GitHub Pages |
-| Config `url` | `https://blog.dadishimwe.com` in `_config.yml` |
+| Config `url` | `https://dadishimwe.com` in `_config.yml` |
 | Repo `CNAME` | `dadishimwe.com` (root file — what Pages publishes as the custom domain) |
 
 If the live hostname and `_config.yml` `url` disagree, canonical links and Open Graph URLs can be wrong. Prefer one hostname: update **both** `CNAME` and `url` together, then redeploy.
@@ -17,7 +17,7 @@ If the live hostname and `_config.yml` `url` disagree, canonical links and Open 
 1. GitHub → repo → **Settings → Pages**: set the custom domain to match `CNAME`, enable **Enforce HTTPS** after DNS verifies.
 2. DNS examples:
    - **Apex** (`dadishimwe.com`): use GitHub Pages A records (or Cloudflare CNAME flattening / ALIAS to `dadishimwe.github.io`).
-   - **Subdomain** (`blog.dadishimwe.com`): `CNAME` → `dadishimwe.github.io`.
+   - **Subdomain** (e.g. `www.dadishimwe.com`): `CNAME` → `dadishimwe.github.io`.
 3. Cloudflare: start **DNS only** (grey cloud) until the Pages certificate is issued; orange-cloud proxy afterward needs SSL mode **Full (strict)**.
 
 ## After domain changes

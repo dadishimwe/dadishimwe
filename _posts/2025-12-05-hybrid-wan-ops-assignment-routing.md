@@ -1,5 +1,5 @@
 ---
-title: "Assignment and routing"
+title: "Ticket assignment and keyword routing for a network support team"
 date: 2025-12-05 10:00:00 +0200
 categories: [Current Career, Hybrid Network Ops]
 tags: [networking, python, flask, automation, ux]
@@ -88,6 +88,6 @@ Do not teach operators that “client create implies assignee.” Teach them tha
 
 ---
 
-**Previous:** [Tenant deep links](/posts/hybrid-wan-ops-tenant-links/)
+**Previous:** [Fixing email deep links in a multi-tenant app with custom domains](/posts/hybrid-wan-ops-tenant-links/)
 
 Project hub: [Hybrid WAN ops platform](/projects/hybrid-network-ops/)

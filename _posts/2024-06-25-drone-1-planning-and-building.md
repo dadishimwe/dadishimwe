@@ -6,7 +6,8 @@ tags: [drone, rc-plane, aerodynamics, prototyping]
 project: drone-1
 series: drone-1
 image:
-  path: /assets/img/thumbs/drone-build_1.webp
+  path: /assets/img/og/drone-build_1.jpg
+  thumb: /assets/img/thumbs/drone-build_1.webp
   alt: "Drone 1 during the build phase"
 author: dadishimwe
 permalink: /posts/drone-1-planning-and-building/

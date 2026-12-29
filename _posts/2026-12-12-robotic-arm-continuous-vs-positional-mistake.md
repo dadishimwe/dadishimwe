@@ -7,7 +7,8 @@ project: robotic-arm
 series: robotic-arm
 mermaid: true
 image:
-  path: /assets/img/thumbs/robotic-arm-rcarm-setup-side.webp
+  path: /assets/img/og/robotic-arm-rcarm-setup-side.jpg
+  thumb: /assets/img/thumbs/robotic-arm-rcarm-setup-side.webp
   alt: "Side view of the smaller three-joint bench build"
 author: dadishimwe
 permalink: /posts/robotic-arm-continuous-vs-positional-mistake/
@@ -60,6 +61,6 @@ Calibrating “min_us / max_us” for five mystery spinners would have burned da
 
 ---
 
-**Previous:** [Starting again with a better test](/posts/robotic-arm-better-test/)
+**Previous:** [Raspberry Pi or ESP32 for a robotic arm, and a better servo test](/posts/robotic-arm-controller-choice/)
 
 **Next:** [Buying servos: continuous rotation vs positional](/posts/robotic-arm-buying-servos-guide/)

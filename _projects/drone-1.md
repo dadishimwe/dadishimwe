@@ -10,7 +10,11 @@ stack: [rc-plane, aerodynamics, prototyping, foam, radio-control]
 cover: /assets/img/projects/drone-1.webp
 repo:
 demo:
+image:
+  path: /assets/img/og/project-drone-1.jpg
+  alt: "Drone 1, a fixed-wing foam RC aircraft"
 featured: true
+featured_order: 2
 category: Personal Projects
 ---
 

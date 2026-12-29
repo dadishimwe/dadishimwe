@@ -4,7 +4,8 @@ date: 2024-09-28 17:00 +0200
 categories: ["Current Career", Software]
 tags: [aws, azure, gcp, aws-lambda, devops]
 image:
-  path: /assets/img/thumbs/serverless.webp
+  path: /assets/img/og/serverless.jpg
+  thumb: /assets/img/thumbs/serverless.webp
   alt: "Serverless platforms"
 author: dadishimwe
 ---

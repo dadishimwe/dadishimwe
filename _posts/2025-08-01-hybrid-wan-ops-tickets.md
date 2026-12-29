@@ -1,5 +1,5 @@
 ---
-title: "Tickets and ops workflow"
+title: "Building tenant-safe support tickets into a network ops console"
 date: 2025-08-01 10:00:00 +0200
 categories: [Current Career, Hybrid Network Ops]
 tags: [networking, python, flask, automation, support]
@@ -71,6 +71,6 @@ Vigil can propose ticket actions later — but proposals still commit through th
 
 ---
 
-**Previous:** [Starlink, Peplink, UniFi integrations](/posts/hybrid-wan-ops-integrations/)
+**Previous:** [Syncing Starlink, Peplink, and UniFi APIs with Celery](/posts/hybrid-wan-ops-integrations/)
 
-**Next:** [Lessons from shipping under ops pressure](/posts/hybrid-wan-ops-lessons/)
+**Next:** [Lessons from shipping a network ops platform under pressure](/posts/hybrid-wan-ops-lessons/)

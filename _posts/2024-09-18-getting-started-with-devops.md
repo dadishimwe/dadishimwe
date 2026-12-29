@@ -4,7 +4,8 @@ date: 2024-09-16 17:00 +0200
 categories: ["Current Career", Software]
 tags: [devops, docker, python]
 image:
-  path: /assets/img/thumbs/devops.webp
+  path: /assets/img/og/devops.jpg
+  thumb: /assets/img/thumbs/devops.webp
   alt: "DevOps"
 author: dadishimwe
 ---

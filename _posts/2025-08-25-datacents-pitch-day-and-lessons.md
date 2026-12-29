@@ -6,7 +6,8 @@ tags: [machine-learning, data-science, collaboration, explainability]
 project: datacents-p2p-lending
 series: datacents
 image:
-  path: /assets/img/thumbs/datacents-home.webp
+  path: /assets/img/og/datacents-home.jpg
+  thumb: /assets/img/thumbs/datacents-home.webp
   alt: "DataCents project site"
 author: dadishimwe
 permalink: /posts/datacents-pitch-day-and-lessons/

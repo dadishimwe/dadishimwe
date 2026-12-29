@@ -7,7 +7,8 @@ project: robotic-arm
 series: robotic-arm
 mermaid: true
 image:
-  path: /assets/img/thumbs/robotic-arm-pd_5f.webp
+  path: /assets/img/og/robotic-arm-pd_5f.jpg
+  thumb: /assets/img/thumbs/robotic-arm-pd_5f.webp
   alt: "S-120-12 supply and Powerwerx PD-5F hub"
 author: dadishimwe
 permalink: /posts/robotic-arm-power/

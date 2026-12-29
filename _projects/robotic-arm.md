@@ -11,7 +11,11 @@ cover: /assets/img/projects/robotic-arm.webp
 hide_cover: true
 repo: https://github.com/dadishimwe/robotic-arm
 demo:
+image:
+  path: /assets/img/og/robotic-arm-robotic_arm1.jpg
+  alt: "Five-servo robotic arm on the bench"
 featured: true
+featured_order: 3
 mermaid: true
 category: Personal Projects
 ---
@@ -113,13 +117,10 @@ Posts use `series: robotic-arm` (oldest → newest under Related posts):
 
 1. [The beginning](/posts/robotic-arm-beginning/)  
 2. [Powering the arm](/posts/robotic-arm-power/)  
-3. [Pi talking to the PCA9685](/posts/robotic-arm-i2c/)  
-4. [First wrist movement](/posts/robotic-arm-wrist-test/)  
-5. [When the motor doesn’t behave](/posts/robotic-arm-servo-behaviour/)  
-6. [Reviewing the code](/posts/robotic-arm-code-review/)  
-7. [Pi or ESP32?](/posts/robotic-arm-controller-choice/)  
-8. [Starting again with a better test](/posts/robotic-arm-better-test/)  
-9. [The MG996R mistake](/posts/robotic-arm-continuous-vs-positional-mistake/) — *side detour*  
-10. [Buying servos: CR vs positional](/posts/robotic-arm-buying-servos-guide/) — *side detour*  
+3. [Getting a Raspberry Pi and PCA9685 to move the first servo](/posts/robotic-arm-i2c/)  
+4. [When an MG996R spins instead of holding position](/posts/robotic-arm-servo-behaviour/)  
+5. [Raspberry Pi or ESP32 for a robotic arm, and a better servo test](/posts/robotic-arm-controller-choice/)  
+6. [The MG996R mistake](/posts/robotic-arm-continuous-vs-positional-mistake/) — *side detour*  
+7. [Buying servos: CR vs positional](/posts/robotic-arm-buying-servos-guide/) — *side detour*  
 
 The weekend **vision-guided teleop** HUD (camera, [Twingate](https://www.twingate.com/), OpenCV TRACK) is a **separate project**, not chapter nine of this five-servo build: [Vision-guided teleop arm](/projects/vision-guided-teleop-arm/).

@@ -17,16 +17,16 @@ layout: page
   </h2>
   <ul class="archives-list list-unstyled">
     {% for post in year_group.items %}
-    <li class="archives-item{% if post.image.path %} archives-item--has-thumb{% endif %}">
+    <li class="archives-item{% if post.image.thumb %} archives-item--has-thumb{% endif %}">
       <time class="archives-date" datetime="{{ post.date | date_to_xmlschema }}">
         <span class="archives-date__day">{{ post.date | date: "%d" }}</span>
         <span class="archives-date__month">{{ post.date | date: "%b" }}</span>
       </time>
       <span class="archives-dot" aria-hidden="true"></span>
-      {% if post.image.path %}
+      {% if post.image.thumb %}
       <a class="archives-thumb" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
         <img
-          src="{{ post.image.path | relative_url }}"
+          src="{{ post.image.thumb | relative_url }}"
           alt=""
           width="48"
           height="48"

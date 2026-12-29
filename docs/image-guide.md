@@ -6,7 +6,8 @@
 |-----|------|--------|
 | Post hero / in-article | `assets/img/` or `assets/img/posts/<series>/` | One folder per series (e.g. `posts/drone-1/`); WebP, max ~1600px |
 | Raw camera dumps | `assets/img/new/` (temporary) | Convert out of here; do not link posts at these originals |
-| Archive thumbnails | `assets/img/thumbs/` | ~128–160px wide, referenced via `image.path` in front matter |
+| Archive thumbnails | `assets/img/thumbs/` | ~128–160px wide, referenced via `image.thumb` in front matter |
+| Link previews | `assets/img/og/` | 1200x630 JPEG, referenced via `image.path` in front matter |
 | Project covers | `assets/img/projects/` | ~1200px wide max |
 | Gallery | `assets/img/gallery/` + `thumbs/` | Full ~1600px + ~480px thumbs; register in `_data/gallery.yml` |
 | Profile / brand | `assets/img/profile.jpeg` (or `.webp`) | Under ~150 KB |
@@ -38,7 +39,8 @@ Always set `width` / `height` (or CSS aspect-ratio) and `loading="lazy"` except 
 
 ```yaml
 image:
-  path: /assets/img/thumbs/openwrt-raspberry-pi.webp
+  path: /assets/img/og/openwrt-raspberry-pi.jpg     # 1200x630 link preview
+  thumb: /assets/img/thumbs/openwrt-raspberry-pi.webp # archive thumbnail
   alt: OpenWRT on Raspberry Pi
 ```
 

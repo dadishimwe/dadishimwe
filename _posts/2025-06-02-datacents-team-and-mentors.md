@@ -6,7 +6,8 @@ tags: [machine-learning, data-science, collaboration]
 project: datacents-p2p-lending
 series: datacents
 image:
-  path: /assets/img/thumbs/datacents-cover.webp
+  path: /assets/img/og/datacents-cover.jpg
+  thumb: /assets/img/thumbs/datacents-cover.webp
   alt: "DataCents logo"
 author: dadishimwe
 permalink: /posts/datacents-team-and-mentors/

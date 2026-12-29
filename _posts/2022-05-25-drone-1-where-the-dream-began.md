@@ -6,7 +6,8 @@ tags: [drone, aviation, prototyping]
 project: drone-1
 series: drone-1
 image:
-  path: /assets/img/thumbs/drone-zipline_1.webp
+  path: /assets/img/og/drone-zipline_1.jpg
+  thumb: /assets/img/thumbs/drone-zipline_1.webp
   alt: "Zipline aircraft during a school visit"
 author: dadishimwe
 permalink: /posts/drone-1-where-the-dream-began/

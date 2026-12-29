@@ -23,7 +23,7 @@ description: >- # used by seo meta and the atom feed
 
 # Fill in the protocol & hostname for your site.
 # e.g. 'https://username.github.io', note that it does not end with a '/'.
-url: "https://blog.dadishimwe.com"
+url: "https://dadishimwe.com"
 
 github:
   username: dadishimwe # change to your github username
@@ -81,7 +81,7 @@ avatar: assets/img/profile.jpeg
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
-social_preview_image: /assets/img/profile.jpeg # string, local or CORS resources
+social_preview_image: /assets/img/og/default.jpg # string, local or CORS resources
 
 # boolean type, the global switch for TOC in posts.
 toc: true
@@ -124,7 +124,9 @@ pwa:
     deny_paths:
       # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
 
-paginate: 10
+# The custom home page lists recent posts itself; paginating it only produced duplicate /pageN/ copies.
+# (The theme supplies a default when this is blank, so keep it above the post count.)
+paginate: 1000
 
 # The base URL of your site
 baseurl: ""
@@ -151,6 +153,13 @@ collections:
     permalink: /projects/:name/
 
 defaults:
+  # Fallback link-preview image; posts and projects override it with their own `image`.
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/img/og/default.jpg
+        alt: Dadi Ishimwe, network and systems engineer in Kigali
   - scope:
       path: "" # An empty string here means all files in the project
       type: posts
@@ -200,6 +209,9 @@ exclude:
   - docs
   - tools
   - README.md
+  - CONTRIBUTING.md
+  - CHANGES_SUMMARY.md
+  - BLOG_IMPROVEMENT_PLAN.md
   - LICENSE
   - rollup.config.js
   - package*.json

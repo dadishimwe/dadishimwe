@@ -6,7 +6,8 @@ categories: ["Current Career", Networking]
 tags: [peplink, speedfusion, networking]
 project: networking-projects
 image:
-  path: /assets/img/thumbs/peplink-bonding.webp
+  path: /assets/img/og/peplink-bonding.jpg
+  thumb: /assets/img/thumbs/peplink-bonding.webp
   alt: "Peplink Bonding"
 author: dadishimwe
 ---

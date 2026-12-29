@@ -6,7 +6,8 @@ tags: [machine-learning, xgboost, shap, explainability, credit-risk, fintech, py
 project: datacents-p2p-lending
 series: datacents
 image:
-  path: /assets/img/thumbs/datacents-shap.webp
+  path: /assets/img/og/datacents-shap.jpg
+  thumb: /assets/img/thumbs/datacents-shap.webp
   alt: "SHAP summary plot of Lending Club default predictors"
 author: dadishimwe
 permalink: /posts/datacents-analysis-model-shap/

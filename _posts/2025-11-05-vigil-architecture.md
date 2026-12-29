@@ -1,5 +1,5 @@
 ---
-title: "Vigil assistant architecture"
+title: "Vigil architecture: an AI assistant beside the ops platform"
 date: 2025-11-05 10:00:00 +0200
 categories: [Current Career, AI]
 tags: [ai, vigil, architecture, python, apis]
@@ -65,4 +65,4 @@ Vigil only pays off if the [hybrid WAN ops platform](/projects/hybrid-network-op
 
 ---
 
-**Previous:** [Tools, guardrails, and chat surfaces](/posts/vigil-tools-and-guardrails/)
+**Previous:** [Guardrails for an AI ops assistant: tools, proposals, and chat surfaces](/posts/vigil-tools-and-guardrails/)

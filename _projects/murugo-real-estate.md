@@ -7,10 +7,13 @@ year: 2025
 role: Lead software developer
 summary: Housing and real estate platform for Rwanda — Laravel MVP through Docker production, grown from an MIT Emerging Talent capstone.
 stack: [laravel, docker, postgresql, nginx]
-cover: /assets/img/projects/murugo.jpg
+cover: /assets/img/projects/murugo.webp
 repo:
 demo:
-featured: true
+image:
+  path: /assets/img/og/murugo.jpg
+  alt: "Murugo, a housing and real estate platform for Rwanda"
+featured: false
 category: Personal Projects
 ---
 

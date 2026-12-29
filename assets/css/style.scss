@@ -136,8 +136,8 @@ $tab-count: {{ site.tabs | size | plus: 1 }}; // plus 1 for home tab
 }
 
 .site-hero__btn--primary {
-  background: var(--btn-backgroup-hover);
-  color: var(--btn-text-hover) !important;
+  background: var(--link-color);
+  color: var(--main-wrapper-bg) !important;
   border: 1px solid transparent;
 }
 
@@ -246,8 +246,8 @@ $tab-count: {{ site.tabs | size | plus: 1 }}; // plus 1 for home tab
 
 .project-filters__chip.is-active,
 .project-filters__chip:hover {
-  background: var(--btn-backgroup-hover);
-  color: var(--btn-text-hover);
+  background: var(--link-color);
+  color: var(--main-wrapper-bg);
   border-color: transparent;
 }
 
@@ -477,8 +477,8 @@ $tab-count: {{ site.tabs | size | plus: 1 }}; // plus 1 for home tab
   border-radius: 0.35rem;
   font-weight: 600;
   text-decoration: none !important;
-  background: var(--btn-backgroup-hover);
-  color: var(--btn-text-hover) !important;
+  background: var(--link-color);
+  color: var(--main-wrapper-bg) !important;
   white-space: nowrap;
 }
 
@@ -715,7 +715,7 @@ html[data-mode="dark"] .github-contrib,
 
 .github-contrib__year[aria-pressed="true"] {
   border-color: var(--link-color);
-  background: var(--btn-backgroup-hover, rgba(0, 0, 0, 0.06));
+  background: var(--tag-bg);
   font-weight: 600;
 }
 
@@ -916,8 +916,8 @@ html[data-mode="dark"] .github-contrib__tooltip,
 
 .tags-sort.is-active,
 .tags-sort:hover {
-  background: var(--btn-backgroup-hover);
-  color: var(--btn-text-hover);
+  background: var(--link-color);
+  color: var(--main-wrapper-bg);
   border-color: transparent;
 }
 
@@ -1344,8 +1344,8 @@ html[data-mode="dark"] .sidebar-bottom a[href*="github"]:hover {
 
 .gallery__chip.is-active,
 .gallery__chip:hover {
-  background: var(--btn-backgroup-hover);
-  color: var(--btn-text-hover);
+  background: var(--link-color);
+  color: var(--main-wrapper-bg);
   border-color: transparent;
 }
 
@@ -1528,106 +1528,19 @@ html.gallery-lightbox-open body {
   }
 }
 
-/* —— Hello intro (Phase 6, home only) —— */
-html.hello-intro-open,
-html.hello-intro-open body {
-  overflow: hidden;
+/* —— Heading spacing ——
+   The theme pads h2/h3 (and pushes .post h1 down) to offset the fixed topbar for
+   in-page anchors. These headings are not anchor targets, so drop the extra gap. */
+.site-hero .site-hero__tagline,
+.resume .resume__name,
+.project-page .project-page__title {
+  margin-top: 0;
 }
 
-.hello-intro {
-  position: fixed;
-  inset: 0;
-  z-index: 2000;
-  display: grid;
-  place-items: center;
-  padding: 1.5rem;
-  background: rgba(8, 10, 14, 0.92);
-}
-
-.hello-intro[hidden] {
-  display: none !important;
-}
-
-.hello-intro__panel {
-  width: min(100%, 36rem);
-  text-align: center;
-}
-
-.hello-intro__sr {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
-.hello-intro__code {
-  margin: 0 0 1.5rem;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  color: #e8f5ef;
-  font-family: "SF Mono", "Fira Code", "Consolas", "Liberation Mono", Menlo, monospace;
-  font-size: clamp(1.35rem, 4.5vw, 2.1rem);
-  font-weight: 500;
-  letter-spacing: 0.02em;
-  line-height: 1.35;
-  white-space: pre-wrap;
-  word-break: break-word;
-}
-
-.hello-intro__cursor {
-  display: inline-block;
-  width: 0.55ch;
-  height: 1.05em;
-  margin-left: 0.1ch;
-  vertical-align: text-bottom;
-  background: #7dffa3;
-  animation: hello-intro-blink 1s step-end infinite;
-}
-
-.hello-intro.is-done {
-  opacity: 0;
-  transition: opacity 0.4s ease;
-}
-
-.hello-intro.is-done .hello-intro__cursor {
-  animation: none;
-  opacity: 0;
-}
-
-.hello-intro__skip {
-  appearance: none;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  background: transparent;
-  color: #f2f2f2;
-  border-radius: 999px;
-  padding: 0.45rem 1.1rem;
-  font-size: 0.9rem;
-  cursor: pointer;
-}
-
-.hello-intro__skip:hover,
-.hello-intro__skip:focus-visible {
-  background: rgba(255, 255, 255, 0.12);
-  outline: none;
-}
-
-@keyframes hello-intro-blink {
-  50% { opacity: 0; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .hello-intro,
-  .hello-intro.is-done {
-    transition: none;
-  }
-
-  .hello-intro__cursor {
-    animation: none;
-  }
+.home-section__head h2,
+.project-card__title,
+.resume h2,
+.resume h3 {
+  margin-top: 0;
+  padding-top: 0;
 }

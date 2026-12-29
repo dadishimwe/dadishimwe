@@ -4,7 +4,8 @@ date: 2024-09-16 17:00 +0200
 categories: ["Current Career", Software]
 tags: [python, flask, fastapi]
 image:
-  path: /assets/img/thumbs/flask-fastapi.webp
+  path: /assets/img/og/flask-fastapi.jpg
+  thumb: /assets/img/thumbs/flask-fastapi.webp
   alt: "Flask vs FastAPI"
 author: dadishimwe
 ---
@@ -48,4 +49,4 @@ A big shoutout to **Sebastián Ramírez**, the mastermind behind FastAPI. Your w
 ### What’s Next?
 In my experience, both frameworks have their place. **Flask** is perfect when you need something lightweight and flexible, while **FastAPI** is a powerhouse for high-performance APIs with tons of out-of-the-box features.
 
-Stay tuned for more insights on **Flask vs. FastAPI**, and let’s chat in the comments! What’s your experience with these frameworks? 🚀
+Stay tuned for more insights on **Flask vs. FastAPI**! 🚀

@@ -7,9 +7,14 @@ year: 2025
 role: Designer & builder (professional)
 summary: Multi-tenant ops console for hybrid WANs — Starlink, Peplink, and UniFi telemetry, usage reporting, tickets, and Vigil AI orchestration.
 stack: [python, flask, postgresql, redis, celery, docker, starlink, peplink, unifi, javascript]
+cover: /assets/img/projects/hybrid-network-ops.webp
 repo:
 demo:
+image:
+  path: /assets/img/og/hybrid-network-ops.jpg
+  alt: "Hybrid WAN ops platform: portals, ops console, and Starlink, Peplink, and UniFi"
 featured: true
+featured_order: 1
 hide_cover: true
 mermaid: true
 category: Current Career
@@ -170,23 +175,23 @@ Python · Flask · Jinja · SQLAlchemy · PostgreSQL · Redis · Celery · Docke
 
 **Foundation arc** (`series: hybrid-network-ops`):
 
-1. [Why a professional ops console](/posts/hybrid-wan-ops-origin/)  
-2. [Tenancy and portals](/posts/hybrid-wan-ops-tenancy/)  
-3. [Starlink, Peplink, UniFi integrations](/posts/hybrid-wan-ops-integrations/)  
-4. [Tickets and ops workflow](/posts/hybrid-wan-ops-tickets/)  
-5. [Lessons from shipping under ops pressure](/posts/hybrid-wan-ops-lessons/)  
+1. [Why I built an ops console for Starlink and Peplink fleets](/posts/hybrid-wan-ops-origin/)  
+2. [Designing multi-tenant access for a Starlink and Peplink console](/posts/hybrid-wan-ops-tenancy/)  
+3. [Syncing Starlink, Peplink, and UniFi APIs with Celery](/posts/hybrid-wan-ops-integrations/)  
+4. [Building tenant-safe support tickets into a network ops console](/posts/hybrid-wan-ops-tickets/)  
+5. [Lessons from shipping a network ops platform under pressure](/posts/hybrid-wan-ops-lessons/)  
 
 **Production hardening arc** (same series, after the foundation pause):
 
-6. [Outbound email in workers](/posts/hybrid-wan-ops-outbound-email/)  
-7. [Tenant deep links](/posts/hybrid-wan-ops-tenant-links/)  
-8. [Assignment and routing](/posts/hybrid-wan-ops-assignment-routing/)  
+6. [Sending ticket emails from Celery workers without a Flask login session](/posts/hybrid-wan-ops-outbound-email/)  
+7. [Fixing email deep links in a multi-tenant app with custom domains](/posts/hybrid-wan-ops-tenant-links/)  
+8. [Ticket assignment and keyword routing for a network support team](/posts/hybrid-wan-ops-assignment-routing/)  
 
 **Vigil mini-series** (`series: vigil`, under Current Career → AI):
 
-1. [What Vigil is](/posts/vigil-what-it-is/)  
-2. [Tools, guardrails, and chat surfaces](/posts/vigil-tools-and-guardrails/)  
-3. [Assistant architecture](/posts/vigil-architecture/)  
+1. [What Vigil is: an AI assistant for network operations](/posts/vigil-what-it-is/)  
+2. [Guardrails for an AI ops assistant: tools, proposals, and chat surfaces](/posts/vigil-tools-and-guardrails/)  
+3. [Vigil architecture: an AI assistant beside the ops platform](/posts/vigil-architecture/)  
 
 ## Related field notes
 

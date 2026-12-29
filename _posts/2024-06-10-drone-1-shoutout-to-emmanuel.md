@@ -6,7 +6,8 @@ tags: [drone, prototyping, aviation]
 project: drone-1
 series: drone-1
 image:
-  path: /assets/img/thumbs/drone-emmanuel_12.webp
+  path: /assets/img/og/drone-emmanuel_12.jpg
+  thumb: /assets/img/thumbs/drone-emmanuel_12.webp
   alt: "Emmanuel with early drone work"
 author: dadishimwe
 permalink: /posts/drone-1-shoutout-to-emmanuel/

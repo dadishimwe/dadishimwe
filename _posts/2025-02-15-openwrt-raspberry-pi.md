@@ -6,7 +6,8 @@ categories: ["Current Career", Networking]
 tags: [openwrt, raspberry-pi, networking]
 project: networking-projects
 image:
-  path: /assets/img/thumbs/openwrt-raspberry-pi.webp
+  path: /assets/img/og/openwrt-raspberry-pi.jpg
+  thumb: /assets/img/thumbs/openwrt-raspberry-pi.webp
   alt: "OpenWRT on Raspberry Pi"
 author: dadishimwe
 ---

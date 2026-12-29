@@ -1,5 +1,5 @@
 ---
-title: "Outbound email in workers"
+title: "Sending ticket emails from Celery workers without a Flask login session"
 date: 2025-11-18 10:00:00 +0200
 categories: [Current Career, Hybrid Network Ops]
 tags: [networking, python, celery, flask, automation, devops]
@@ -91,6 +91,6 @@ html = jinja_env.get_template("emails/ticket_created.html").render(
 
 ---
 
-**Previous:** [Lessons from shipping under ops pressure](/posts/hybrid-wan-ops-lessons/)
+**Previous:** [Lessons from shipping a network ops platform under pressure](/posts/hybrid-wan-ops-lessons/)
 
-**Next:** [Tenant deep links](/posts/hybrid-wan-ops-tenant-links/)
+**Next:** [Fixing email deep links in a multi-tenant app with custom domains](/posts/hybrid-wan-ops-tenant-links/)

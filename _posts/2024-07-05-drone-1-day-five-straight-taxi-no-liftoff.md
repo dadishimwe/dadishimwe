@@ -6,7 +6,8 @@ tags: [drone, rc-plane, aerodynamics, prototyping]
 project: drone-1
 series: drone-1
 image:
-  path: /assets/img/thumbs/drone-day_5of1.webp
+  path: /assets/img/og/drone-day_5of1.jpg
+  thumb: /assets/img/thumbs/drone-day_5of1.webp
   alt: "Day Five rebuilt Drone 1 ready for taxi tests"
 author: dadishimwe
 permalink: /posts/drone-1-day-five-straight-taxi-no-liftoff/

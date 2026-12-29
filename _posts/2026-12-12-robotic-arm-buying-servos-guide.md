@@ -7,7 +7,8 @@ project: robotic-arm
 series: robotic-arm
 mermaid: true
 image:
-  path: /assets/img/thumbs/robotic-arm-rcarm-setup.webp
+  path: /assets/img/og/robotic-arm-rcarm-setup.jpg
+  thumb: /assets/img/thumbs/robotic-arm-rcarm-setup.webp
   alt: "Bench setup with Raspberry Pi and servo driver"
 author: dadishimwe
 permalink: /posts/robotic-arm-buying-servos-guide/

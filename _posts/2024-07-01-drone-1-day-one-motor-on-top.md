@@ -6,7 +6,8 @@ tags: [drone, rc-plane, aerodynamics, prototyping]
 project: drone-1
 series: drone-1
 image:
-  path: /assets/img/thumbs/drone-day_1of1.webp
+  path: /assets/img/og/drone-day_1of1.jpg
+  thumb: /assets/img/thumbs/drone-day_1of1.webp
   alt: "Drone 1 on Day One with motor mounted on top"
 author: dadishimwe
 permalink: /posts/drone-1-day-one-motor-on-top/

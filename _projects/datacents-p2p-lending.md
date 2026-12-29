@@ -11,7 +11,11 @@ cover: /assets/img/posts/datacents/dashboard-risk.webp
 hide_cover: true
 repo: https://github.com/MIT-Emerging-Talent/ET6-CDSP-group-15-repo
 demo: https://datacents2.vercel.app/
+image:
+  path: /assets/img/og/datacents-cover.jpg
+  alt: "DataCents logo"
 featured: true
+featured_order: 4
 category: Learning
 ---
 

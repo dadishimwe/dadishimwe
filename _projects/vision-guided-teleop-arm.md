@@ -10,7 +10,10 @@ stack: [raspberry-pi, pca9685, flask, picamera2, opencv, twingate, systemd, robo
 cover: /assets/img/projects/vision-guided-teleop-arm.webp
 repo: https://github.com/dadishimwe/robotic-arm
 demo:
-featured: true
+image:
+  path: /assets/img/og/project-teleop.jpg
+  alt: "Three-joint teleoperated servo rig"
+featured: false
 mermaid: true
 category: Personal Projects
 ---

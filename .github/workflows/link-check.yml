@@ -45,7 +45,7 @@ jobs:
         with:
           args: >-
             --offline
-            --base _site
+            --root-dir ${{ github.workspace }}/_site
             --exclude 'mailto:|javascript:|#'
             '_site/**/*.html'
           fail: true

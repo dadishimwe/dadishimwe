@@ -2,7 +2,7 @@
 
 ## Smoke (after each deploy)
 
-- [ ] Home hero + featured projects render; intro only once per session (Skip / Escape work)
+- [ ] Home hero + featured projects render
 - [ ] Dark / light toggle; mobile sidebar
 - [ ] Projects filters; Gallery filters + lightbox (Escape, arrows)
 - [ ] Archives year groups + thumbs; Categories expand; Tags search
@@ -12,7 +12,7 @@
 
 - [ ] Tab through home CTAs, nav, gallery chips, lightbox controls
 - [ ] Visible focus rings on chips / buttons
-- [ ] `prefers-reduced-motion`: no hello-intro overlay; gallery layout still works
+- [ ] `prefers-reduced-motion`: no motion effects; gallery layout still works
 
 ## Performance
 

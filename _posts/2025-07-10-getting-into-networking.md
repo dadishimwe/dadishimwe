@@ -6,7 +6,8 @@ categories: ["Current Career", Networking]
 tags: [networking]
 project: networking-projects
 image:
-  path: /assets/img/thumbs/networking-career.webp
+  path: /assets/img/og/networking-career.jpg
+  thumb: /assets/img/thumbs/networking-career.webp
   alt: "Networking career path"
 author: dadishimwe
 ---

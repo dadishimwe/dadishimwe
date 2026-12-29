@@ -1,5 +1,5 @@
 ---
-title: "Tenancy and portals"
+title: "Designing multi-tenant access for a Starlink and Peplink console"
 date: 2025-04-15 10:00:00 +0200
 categories: [Current Career, Hybrid Network Ops]
 tags: [networking, multi-tenant, flask, python, saas]
@@ -86,6 +86,6 @@ Next up: how Starlink, Peplink, and UniFi data actually lands in PostgreSQL with
 
 ---
 
-**Previous:** [Why a professional ops console](/posts/hybrid-wan-ops-origin/)
+**Previous:** [Why I built an ops console for Starlink and Peplink fleets](/posts/hybrid-wan-ops-origin/)
 
-**Next:** [Starlink, Peplink, UniFi integrations](/posts/hybrid-wan-ops-integrations/)
+**Next:** [Syncing Starlink, Peplink, and UniFi APIs with Celery](/posts/hybrid-wan-ops-integrations/)

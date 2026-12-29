@@ -7,7 +7,8 @@ project: vision-guided-teleop-arm
 series: vision-guided-teleop-arm
 mermaid: true
 image:
-  path: /assets/img/thumbs/robotic-arm-rcarm-night-vision.webp
+  path: /assets/img/og/robotic-arm-rcarm-night-vision.jpg
+  thumb: /assets/img/thumbs/robotic-arm-rcarm-night-vision.webp
   alt: "Live optic feed on the Lattice-style arm control HUD"
 author: dadishimwe
 permalink: /posts/vision-guided-teleop-two-day-hud/

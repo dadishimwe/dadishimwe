@@ -7,7 +7,8 @@ project: robotic-arm
 series: robotic-arm
 mermaid: true
 image:
-  path: /assets/img/thumbs/robotic-arm-robotic_arm1.webp
+  path: /assets/img/og/robotic-arm-robotic_arm1.jpg
+  thumb: /assets/img/thumbs/robotic-arm-robotic_arm1.webp
   alt: "Five-servo robotic arm on the bench"
 author: dadishimwe
 permalink: /posts/robotic-arm-beginning/

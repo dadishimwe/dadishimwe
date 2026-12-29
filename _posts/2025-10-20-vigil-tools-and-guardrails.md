@@ -1,5 +1,5 @@
 ---
-title: "Vigil tools, guardrails, and chat surfaces"
+title: "Guardrails for an AI ops assistant: tools, proposals, and chat surfaces"
 date: 2025-10-20 10:00:00 +0200
 categories: [Current Career, AI]
 tags: [ai, vigil, orchestration, slack, security]
@@ -60,6 +60,6 @@ Next: how the assistant service sits next to the Flask app and APIs.
 
 ---
 
-**Previous:** [What Vigil is](/posts/vigil-what-it-is/)
+**Previous:** [What Vigil is: an AI assistant for network operations](/posts/vigil-what-it-is/)
 
-**Next:** [Vigil assistant architecture](/posts/vigil-architecture/)
+**Next:** [Vigil architecture: an AI assistant beside the ops platform](/posts/vigil-architecture/)

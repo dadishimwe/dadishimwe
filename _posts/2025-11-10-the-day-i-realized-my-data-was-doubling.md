@@ -453,5 +453,5 @@ If the answer to any of these is "no," I know I have more work to do.
 
 ---
 
-*Have you encountered similar issues with API data management? What patterns do you use to prevent duplicates? I'd love to hear your stories in the comments.*
+*Have you encountered similar issues with API data management? What patterns do you use to prevent duplicates? I'd love to hear your stories by [email](mailto:dadishimwe0@gmail.com).*
 

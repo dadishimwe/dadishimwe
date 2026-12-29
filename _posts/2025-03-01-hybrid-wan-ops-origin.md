@@ -1,5 +1,5 @@
 ---
-title: "Why a professional ops console"
+title: "Why I built an ops console for Starlink and Peplink fleets"
 date: 2025-03-01 10:00:00 +0200
 categories: [Current Career, Hybrid Network Ops]
 tags: [networking, starlink, peplink, python, flask, multi-tenant]
@@ -78,4 +78,4 @@ Project hub: [Hybrid WAN ops platform](/projects/hybrid-network-ops/).
 
 ---
 
-**Next:** [Tenancy and portals](/posts/hybrid-wan-ops-tenancy/)
+**Next:** [Designing multi-tenant access for a Starlink and Peplink console](/posts/hybrid-wan-ops-tenancy/)

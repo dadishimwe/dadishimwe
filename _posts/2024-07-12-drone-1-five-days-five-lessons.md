@@ -6,7 +6,8 @@ tags: [drone, rc-plane, aerodynamics, prototyping]
 project: drone-1
 series: drone-1
 image:
-  path: /assets/img/thumbs/drone-group-sunrise.webp
+  path: /assets/img/og/drone-group-sunrise.jpg
+  thumb: /assets/img/thumbs/drone-group-sunrise.webp
   alt: "Drone 1 team at sunrise after the test week"
 author: dadishimwe
 permalink: /posts/drone-1-five-days-five-lessons/

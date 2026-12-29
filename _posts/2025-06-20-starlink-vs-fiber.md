@@ -6,7 +6,8 @@ categories: ["Current Career", Networking]
 tags: [starlink, networking]
 project: networking-projects
 image:
-  path: /assets/img/thumbs/starlink-vs-fiber.webp
+  path: /assets/img/og/starlink-vs-fiber.jpg
+  thumb: /assets/img/thumbs/starlink-vs-fiber.webp
   alt: "Starlink vs Fiber"
 author: dadishimwe
 ---

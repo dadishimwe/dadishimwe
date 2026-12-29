@@ -6,8 +6,7 @@ tagline: Network & systems engineer building connectivity, software and robots f
 role: Security Network Engineer & Software Engineer
 location: Kigali, Rwanda
 email: dadishimwe0@gmail.com
-phone: "[removed]"
-website: https://www.dadishimwe.com
+website: https://dadishimwe.com
 pdf: /assets/resume/dadi-ishimwe.pdf
 
 links:
@@ -16,9 +15,7 @@ links:
   - label: LinkedIn
     url: https://www.linkedin.com/in/dadi-ishimwe-473a50275
   - label: Website
-    url: https://www.dadishimwe.com
-  - label: Blog
-    url: https://blog.dadishimwe.com
+    url: https://dadishimwe.com
 
 summary: >-
   Security network engineer and software engineer specializing in resilient
