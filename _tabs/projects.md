@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 icon: fas fa-code
-order: 2
+order: 1
 ---
 
 <p class="projects-intro">

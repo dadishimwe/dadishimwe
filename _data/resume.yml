@@ -1,4 +1,5 @@
 # Single source of truth for About + PDF resume.
+# After editing, rebuild the PDF: python3 tools/build_resume.py
 # Do not add unpublished / confidential client or product names.
 
 name: Dadi Ishimwe

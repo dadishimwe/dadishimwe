@@ -19,6 +19,25 @@ description: Dadi Ishimwe — network and systems engineer in Kigali. Projects, 
   </div>
 </section>
 
+{% if site.data.start_here %}
+<section class="home-section home-section--start" aria-labelledby="start-heading">
+  <div class="home-section__head">
+    <h2 id="start-heading">Start here</h2>
+  </div>
+  <ul class="recent-posts">
+    {% for url in site.data.start_here %}
+    {% assign post = site.posts | where: "url", url | first %}
+    {% if post %}
+    <li class="recent-posts__item">
+      <a class="recent-posts__title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <p class="recent-posts__excerpt">{{ post.summary | default: post.excerpt | strip_html | truncate: 140 }}</p>
+    </li>
+    {% endif %}
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
 <section class="home-section home-section--posts" aria-labelledby="recent-heading">
   <div class="home-section__head">
     <h2 id="recent-heading">Recent posts</h2>

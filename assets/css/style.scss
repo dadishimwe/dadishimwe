@@ -1544,3 +1544,19 @@ html.gallery-lightbox-open body {
   margin-top: 0;
   padding-top: 0;
 }
+
+/* —— Home: avoid repeating the sidebar ——
+   From 850px up the theme shows the sidebar, which already has the photo. */
+@media (min-width: 850px) {
+  .site-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .site-hero__media {
+    display: none;
+  }
+
+  body:has(.site-hero) #sidebar .site-subtitle {
+    display: none;
+  }
+}

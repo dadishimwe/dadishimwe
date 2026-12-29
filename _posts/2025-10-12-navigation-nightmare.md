@@ -35,6 +35,7 @@ After much experimentation, I landed on a multi-part solution that addressed all
 
 For logged-in users on desktop, I replaced the long text links with a set of clean, intuitive icons. To ensure that the icons were still understandable, I added tooltips that would appear on hover, revealing the name of the navigation item.
 
+{% raw %}
 ```html
 <!-- Example: My Properties Link -->
 <a href="{{ route('my-properties') }}" class="relative group">
@@ -44,6 +45,7 @@ For logged-in users on desktop, I replaced the long text links with a set of cle
     </span>
 </a>
 ```
+{% endraw %}
 
 This simple change immediately decluttered the navigation bar and gave the search bar the space it needed.
 

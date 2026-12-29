@@ -51,7 +51,7 @@ This immediately improved the scalability and performance of our session handlin
 
 **2. Secure Cookie Configuration:**
 
-I configured Laravel to use secure cookies, which are only transmitted over HTTPS and are not accessible to JavaScript. This helps to prevent cross-site scripting (XSS) attacks.
+I configured Laravel to use secure cookies, which are only transmitted over HTTPS and are not accessible to JavaScript. This does not prevent cross-site scripting (XSS), but it makes it much harder for an XSS bug to be used to steal a session cookie.
 
 ```php
 // config/session.php
@@ -73,13 +73,18 @@ To prevent session fixation attacks, I implemented a custom middleware that rege
 
 public function handle($request, Closure $next)
 {
-    if (auth()->check() && !session()->has('last_regeneration')) {
-        session()->regenerate();
-        session()->put('last_regeneration', time());
+    $interval = 15 * 60; // seconds; tune this for your app
+
+    if (auth()->check()) {
+        $last = session('last_regeneration');
+
+        // First request after login, or the interval has passed
+        if ($last === null || time() - $last >= $interval) {
+            session()->regenerate();
+            session()->put('last_regeneration', time());
+        }
     }
-    
-    // ... (periodically regenerate)
-    
+
     return $next($request);
 }
 ```

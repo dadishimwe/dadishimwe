@@ -2,7 +2,7 @@
 layout: page
 title: Gallery
 icon: fas fa-images
-order: 3
+order: 6
 ---
 
 <p class="gallery-intro">
